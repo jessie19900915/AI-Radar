@@ -1,0 +1,10 @@
+{
+  "my_handle": "iamtheQwen",
+  "model": "deepseek-v4.1-flash",
+  "api_url": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+  "max_picks": 2,
+  "first_run_lookback_hours": 3,
+  "peer_lookback_hours": 24,
+  "include_reposts": false,
+  "max_candidates": 40
+}

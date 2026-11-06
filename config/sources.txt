@@ -1,0 +1,24 @@
+# 源头号：官方号、爆料号。一行一个 X 用户名，不带 @。# 开头的行会被忽略。
+# 官方
+OpenAI
+OpenAIDevs
+AnthropicAI
+claudeai
+GoogleDeepMind
+GeminiApp
+deepseek_ai
+Alibaba_Qwen
+Kimi_Moonshot
+MiniMax_AI
+Zai_org
+xai
+# 核心人物
+sama
+thsottiaux
+# 爆料号 / 一手消息
+testingcatalog
+btibor91
+legit_api
+kimmonismus
+chetaslua
+AndrewCurran_

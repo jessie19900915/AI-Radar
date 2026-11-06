@@ -1,0 +1,42 @@
+name: AI 热点雷达
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # 每小时第 17 分跑一次（UTC，和北京时间只差小时，不影响分钟）
+  workflow_dispatch:
+    inputs:
+      lookback_hours:
+        description: "手动测试：看最近几小时的帖子（留空 = 正常模式，只看上一轮之后的）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 跑雷达
+        env:
+          OPENCODE_KEY: ${{ secrets.OPENCODE_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours }}
+        run: python radar.py
+      - name: 保存去重记录
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json
+          git diff --cached --quiet || (git commit -m "radar: 更新去重记录" && git push)
