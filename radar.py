@@ -60,11 +60,18 @@ def fetch_posts(handle, pages=1):
 
 
 def safe_fetch(handle, pages=1):
-    try:
-        return handle, fetch_posts(handle, pages)
-    except Exception as e:  # noqa: BLE001
-        print(f"[warn] 拉取 @{handle} 失败: {e}")
-        return handle, []
+    last = None
+    for i in range(3):
+        try:
+            posts = fetch_posts(handle, pages)
+            if posts:
+                return handle, posts
+            last = "返回 0 条"
+        except Exception as e:  # noqa: BLE001
+            last = e
+        time.sleep(3 * (i + 1))
+    print(f"[warn] 拉取 @{handle} 失败: {last}")
+    return handle, []
 
 
 def created(p):
@@ -114,7 +121,7 @@ def main():
         seen_filter = True
     print(f"本轮看 {since.isoformat()} 之后的新帖")
 
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(3) as ex:
         src_res = list(ex.map(safe_fetch, sources))
         peer_res = list(ex.map(safe_fetch, peers))
         _, mine = safe_fetch(cfg["my_handle"], pages=2)
@@ -142,6 +149,7 @@ def main():
                 "views_per_hour": int(views / age_h),
                 "text": full_text(p)[:700],
             })
+    print("各号拉到的帖子数：", ", ".join(f"{h}={len(p)}" for h, p in src_res))
     cands.sort(key=lambda c: c["views_per_hour"], reverse=True)
     cands = cands[: cfg["max_candidates"]]
     print(f"新帖候选 {len(cands)} 条")
