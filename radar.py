@@ -51,7 +51,12 @@ def fetch_posts(handle, pages=1):
         url = f"https://api.fxtwitter.com/2/profile/{handle}/statuses"
         if cursor:
             url += "?cursor=" + urllib.parse.quote(cursor)
-        d = get_json(url)
+        try:
+            d = get_json(url)
+        except Exception:  # noqa: BLE001
+            if posts:
+                break  # 翻页失败就用已经拿到的
+            raise
         posts += d.get("results") or []
         cursor = (d.get("cursor") or {}).get("bottom")
         if not cursor:
