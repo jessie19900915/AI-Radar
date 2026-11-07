@@ -39,11 +39,6 @@ def get_json(url, headers=None, data=None, timeout=15, tries=2):
             req = urllib.request.Request(url, headers=h, data=data)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
-        except urllib.error.HTTPError as e:
-            last = e
-            if 400 <= e.code < 500 and e.code != 429:
-                break  # 账号不存在之类的错误，重试也没用，直接放弃省时间
-            time.sleep(1)
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(1)
@@ -77,10 +72,6 @@ def safe_fetch(handle, pages=1):
             if posts:
                 return handle, posts
             last = "返回 0 条"
-        except urllib.error.HTTPError as e:
-            last = e
-            if 400 <= e.code < 500 and e.code != 429:
-                break
         except Exception as e:  # noqa: BLE001
             last = e
         time.sleep(2)
@@ -128,7 +119,8 @@ def main():
         since = NOW - timedelta(hours=float(override))
         seen_filter = False  # 手动测试：按时间窗口看，不管看没看过
     elif state.get("last_run"):
-        since = datetime.fromisoformat(state["last_run"])
+        # 往回多看 3 小时：某个号这轮没拉到，下轮还能补上；看过的帖子靠 seen 去重
+        since = min(datetime.fromisoformat(state["last_run"]), NOW - timedelta(hours=3))
         seen_filter = True
     else:
         since = NOW - timedelta(hours=cfg["first_run_lookback_hours"])
@@ -136,7 +128,7 @@ def main():
     print(f"本轮看 {since.isoformat()} 之后的新帖")
 
     t0 = time.time()
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(3) as ex:
         mine_f = ex.submit(safe_fetch, cfg["my_handle"], 2)
         src_res = list(ex.map(safe_fetch, sources))
         peer_res = list(ex.map(safe_fetch, peers))
