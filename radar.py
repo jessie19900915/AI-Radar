@@ -30,7 +30,7 @@ def read_list(name):
     return out
 
 
-def get_json(url, headers=None, data=None, timeout=30, tries=2):
+def get_json(url, headers=None, data=None, timeout=15, tries=2):
     h = {"User-Agent": UA}
     h.update(headers or {})
     last = None
@@ -39,9 +39,14 @@ def get_json(url, headers=None, data=None, timeout=30, tries=2):
             req = urllib.request.Request(url, headers=h, data=data)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
+        except urllib.error.HTTPError as e:
+            last = e
+            if 400 <= e.code < 500 and e.code != 429:
+                break  # 账号不存在之类的错误，重试也没用，直接放弃省时间
+            time.sleep(1)
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(2 * (i + 1))
+            time.sleep(1)
     raise last
 
 
@@ -66,15 +71,19 @@ def fetch_posts(handle, pages=1):
 
 def safe_fetch(handle, pages=1):
     last = None
-    for i in range(3):
+    for i in range(2):
         try:
             posts = fetch_posts(handle, pages)
             if posts:
                 return handle, posts
             last = "返回 0 条"
+        except urllib.error.HTTPError as e:
+            last = e
+            if 400 <= e.code < 500 and e.code != 429:
+                break
         except Exception as e:  # noqa: BLE001
             last = e
-        time.sleep(3 * (i + 1))
+        time.sleep(2)
     print(f"[warn] 拉取 @{handle} 失败: {last}")
     return handle, []
 
@@ -126,10 +135,13 @@ def main():
         seen_filter = True
     print(f"本轮看 {since.isoformat()} 之后的新帖")
 
-    with ThreadPoolExecutor(3) as ex:
+    t0 = time.time()
+    with ThreadPoolExecutor(6) as ex:
+        mine_f = ex.submit(safe_fetch, cfg["my_handle"], 2)
         src_res = list(ex.map(safe_fetch, sources))
         peer_res = list(ex.map(safe_fetch, peers))
-        _, mine = safe_fetch(cfg["my_handle"], pages=2)
+        _, mine = mine_f.result()
+    print(f"拉取耗时 {time.time() - t0:.0f} 秒")
 
     cands, new_ids = [], []
     for handle, posts in src_res:
