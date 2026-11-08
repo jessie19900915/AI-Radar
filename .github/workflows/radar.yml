@@ -42,4 +42,4 @@ jobs:
           git config user.name "radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/seen.json
-          git diff --cached --quiet || (git commit -m "radar: 更新去重记录" && git push)
+          git diff --cached --quiet || (git commit -m "radar: 更新去重记录" && (git push || (git pull --rebase -X theirs && git push)))
