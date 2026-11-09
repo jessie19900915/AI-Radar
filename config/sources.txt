@@ -15,6 +15,12 @@ xai
 # 核心人物
 sama
 thsottiaux
+elonmusk
+demishassabis
+DarioAmodei
+# 科技媒体（大佬新闻、内幕报道）
+Techmeme
+theinformation
 # 爆料号 / 一手消息
 testingcatalog
 btibor91
