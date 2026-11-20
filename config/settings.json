@@ -6,5 +6,5 @@
   "first_run_lookback_hours": 3,
   "peer_lookback_hours": 24,
   "include_reposts": false,
-  "max_candidates": 40
+  "max_candidates": 60
 }

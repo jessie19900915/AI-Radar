@@ -28,3 +28,43 @@ legit_api
 kimmonismus
 chetaslua
 AndrewCurran_
+# AI 圈大 V（2026-11-20 加）：OpenAI
+karpathy
+gdb
+markchen90
+polynoamial
+tszzl
+# Anthropic
+bcherny
+alexalbert__
+jackclarkSF
+# 谷歌、微软、Meta 等
+OfficialLoganK
+JeffDean
+sundarpichai
+satyanadella
+mustafasuleyman
+alexandr_wang
+ylecun
+AravSrinivas
+DrJimFan
+# 中国模型观察、跑分、AI 用法
+teortaxesTex
+ArtificialAnlys
+emollick
+# AI 网红、投资人（非纯技术）
+rowancheung
+minchoi
+heyBarsee
+AiBreakfast
+MatthewBerman
+mreflow
+mckaywrigley
+levelsio
+deedydas
+bindureddy
+Yuchenj_UW
+alliekmiller
+chamath
+pmarca
+paulg
