@@ -179,8 +179,8 @@ def main():
     picks = [p for p in picks if str(p.get("id")) in by_id][: cfg["max_picks"]]
     print(f"选中 {len(picks)} 条")
 
-    for pk in picks:
-        open_issue(pk, by_id[str(pk["id"])])
+    if cands:
+        open_list_issue(cands, {str(p["id"]): p for p in picks})
 
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
@@ -230,6 +230,42 @@ def judge(cfg, rules, cands, peer_lines, mine_lines):
     except Exception:  # noqa: BLE001
         print("[warn] 模型输出不是 JSON：", content[:500])
         return []
+
+
+def open_list_issue(cands, picked):
+    """每轮把抓到的新帖全部列进一条 issue，DeepSeek 选中的标 ⭐，由她自己挑。"""
+    bj_now = (NOW + timedelta(hours=8)).strftime("%m-%d %H:%M")
+    lines = []
+    order = sorted(cands, key=lambda c: (c["id"] not in picked, -c["views_per_hour"]))
+    for i, c in enumerate(order, 1):
+        bj = (datetime.strptime(c["posted_utc"], "%m-%d %H:%M") + timedelta(hours=8)).strftime("%m-%d %H:%M")
+        text = re.sub(r"\s+", " ", c["text"]).strip()
+        if len(text) > 160:
+            text = text[:160] + "…"
+        star = "⭐ " if c["id"] in picked else ""
+        tag = f"（{picked[c['id']].get('title', '')}）" if c["id"] in picked else ""
+        lines.append(
+            f"{i}. {star}@{c['account']}{tag} · {bj} · 每小时约 {c['views_per_hour']} 浏览 · {c['likes']} 赞\n"
+            f"   {text}\n   {c['url']}"
+        )
+    title = f"📋 {bj_now} 本轮抓到 {len(cands)} 条"
+    body = "⭐ 是 DeepSeek 觉得值得发的，其余按每小时浏览量排序，时间均为北京时间。\n\n" + "\n\n".join(lines)
+    _post_issue(title, body)
+
+
+def _post_issue(title, body):
+    token = os.environ.get("GITHUB_TOKEN")
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    owner = os.environ.get("RADAR_ASSIGNEE") or (repo or "/").split("/")[0]
+    if not token or not repo:
+        print("（本地运行，不开 issue）\n", title, "\n", body)
+        return
+    data = json.dumps({"title": title, "body": body, "assignees": [owner]}).encode()
+    r = get_json(f"https://api.github.com/repos/{repo}/issues", data=data, headers={
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+    }, tries=1)
+    print("已开 issue:", r.get("html_url"))
 
 
 def open_issue(pk, c):
