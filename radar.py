@@ -160,7 +160,15 @@ def main():
             })
     print("各号拉到的帖子数：", ", ".join(f"{h}={len(p)}" for h, p in src_res))
     cands.sort(key=lambda c: c["views_per_hour"], reverse=True)
-    cands = cands[: cfg["max_candidates"]]
+    caps = {k.lower(): v for k, v in cfg.get("per_account_cap", {}).items()}
+    kept, count = [], {}
+    for c in cands:
+        a = c["account"].lower()
+        count[a] = count.get(a, 0) + 1
+        if a in caps and count[a] > caps[a]:
+            continue
+        kept.append(c)
+    cands = kept[: cfg["max_candidates"]]
     print(f"新帖候选 {len(cands)} 条")
 
     peer_cut = NOW - timedelta(hours=cfg["peer_lookback_hours"])
