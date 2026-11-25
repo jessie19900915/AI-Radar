@@ -9,5 +9,6 @@
   "max_candidates": 60,
   "per_account_cap": {
     "teortaxesTex": 2
-  }
+  },
+  "min_views_per_hour": 10000
 }

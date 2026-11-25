@@ -159,6 +159,8 @@ def main():
                 "text": full_text(p)[:700],
             })
     print("各号拉到的帖子数：", ", ".join(f"{h}={len(p)}" for h, p in src_res))
+    floor = cfg.get("min_views_per_hour", 0)
+    cands = [c for c in cands if c["views_per_hour"] >= floor]
     cands.sort(key=lambda c: c["views_per_hour"], reverse=True)
     caps = {k.lower(): v for k, v in cfg.get("per_account_cap", {}).items()}
     kept, count = [], {}
