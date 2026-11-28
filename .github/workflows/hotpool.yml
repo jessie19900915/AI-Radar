@@ -1,0 +1,41 @@
+name: 热点池试跑 (Hark-X 抓法)
+
+on:
+  schedule:
+    - cron: "5,35 * * * *"   # 每 30 分钟一轮
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: hotpool
+  cancel-in-progress: false
+
+jobs:
+  hotpool:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓热点入池并汇报
+        env:
+          HARK_ROOT: ${{ github.workspace }}/hotpool
+          VEKN_WORK: ${{ github.workspace }}/hotpool/work
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENCODE_KEY: ${{ secrets.OPENCODE_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python hotpool/tools/pool_feed.py feed || true
+          python hotpool/tools/report.py
+      - name: 保存状态
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hotpool/x_playbook/state
+          git diff --cached --quiet || (git commit -m "hotpool: 更新状态" && (git push || (git pull --rebase -X theirs && git push)))
