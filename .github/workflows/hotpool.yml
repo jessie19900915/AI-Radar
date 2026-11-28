@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "5,35 * * * *"   # 每 30 分钟一轮
   workflow_dispatch:
+  # GitHub 自带定时器经常不准时: 每次 AI 热点雷达跑完 (她的 Hark 任务每小时叫醒一次) 也顺带跑一轮
+  workflow_run:
+    workflows: ["AI 热点雷达"]
+    types: [completed]
 
 permissions:
   contents: write
