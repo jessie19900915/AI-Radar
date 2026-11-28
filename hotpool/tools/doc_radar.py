@@ -187,7 +187,7 @@ def forum_hot(data):
         if not t.get('id'):
             continue
         hot = (t.get('posts_count') or 0) >= 10 or (t.get('views') or 0) >= 300
-        if (hot and FORUM_KW.search(t.get('title') or '')) or (t.get('closed') and (t.get('posts_count') or 0) >= 3):
+        if hot and (FORUM_KW.search(t.get('title') or '') or t.get('closed')):  # 2026-11-28: 锁帖也要够热, 去掉几十浏览的小帖
             out.append(t)
     return out
 
