@@ -70,3 +70,5 @@ pmarca
 paulg
 theo
 TokenGremlin
+Polymarket
+arena

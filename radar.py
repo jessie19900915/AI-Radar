@@ -161,6 +161,9 @@ def main():
     print("各号拉到的帖子数：", ", ".join(f"{h}={len(p)}" for h, p in src_res))
     floor = cfg.get("min_views_per_hour", 0)
     cands = [c for c in cands if c["views_per_hour"] >= floor]
+    ai_only = {k.lower() for k in cfg.get("ai_only_accounts", [])}
+    ai_re = re.compile(cfg.get("ai_keywords_regex", r"(?i)\bAI\b"))
+    cands = [c for c in cands if c["account"].lower() not in ai_only or ai_re.search(c["text"])]
     cands.sort(key=lambda c: c["views_per_hour"], reverse=True)
     caps = {k.lower(): v for k, v in cfg.get("per_account_cap", {}).items()}
     kept, count = [], {}
