@@ -290,6 +290,61 @@ def collect_meme():
     return out
 
 
+# ---- 2026-11-30 倩文复盘加: Claude Code / Codex 的 GitHub issue 热帖 (用户维权、额度、计费的一手源) ----
+GH_REPOS = ('anthropics/claude-code', 'openai/codex')
+GH_MIN_HEAT = 6    # 赞 + 评论 >= 6 才收 (只收读者钱包/账号相关的标题, 普通 bug 不收)
+GH_IMPACT = re.compile(r'(?i)usage|quota|rate.?limit|limit|billing|bill|charg|credit|token|cost|price|pricing|plan\b|subscription|banned|ban\b|suspend|refus|nerf|dumb|degrad|worse|retire|deprecat|downgrad|lobotom|weekly|5.?hour|cap\b')
+
+
+def collect_github():
+    import urllib.request, urllib.parse
+    created = time.strftime('%Y-%m-%d', time.gmtime(time.time() - 10 * 86400))
+    updated = time.strftime('%Y-%m-%d', time.gmtime(time.time() - 48 * 3600))
+    tok = os.environ.get('GITHUB_TOKEN')
+    out = []
+    for repo in GH_REPOS:
+        q = urllib.parse.quote(f'repo:{repo} is:issue created:>={created} updated:>={updated}')
+        req = urllib.request.Request(f'https://api.github.com/search/issues?q={q}&sort=comments&order=desc&per_page=40',
+                                     headers={'Accept': 'application/vnd.github+json', 'User-Agent': 'hotpool',
+                                              **({'Authorization': 'Bearer ' + tok} if tok else {})})
+        try:
+            items = json.load(urllib.request.urlopen(req, timeout=20)).get('items', [])
+        except Exception as e:  # noqa: BLE001
+            out.append({'_err': f'{repo}: {e!r}'[:120]})
+            continue
+        for it in items:
+            heat = int((it.get('reactions') or {}).get('total_count') or 0) + int(it.get('comments') or 0)
+            title = (it.get('title') or '').strip()
+            if heat < GH_MIN_HEAT or not GH_IMPACT.search(title):
+                continue
+            out.append({'kind': 'news', 'sub': '[GitHub热帖]', 'url': it['html_url'], 'author': repo,
+                        'title': f"{title} (赞+评论 {heat})", 'source_text': f"{title}\n{(it.get('body') or '')[:600]}",
+                        'score': float(min(15000, heat * 400)), 'created_at': None, 'src': 'github'})
+    return out
+
+
+AI_TOPIC = re.compile(r'(?i)\b(AI|AGI|LLM|GPT|OpenAI|ChatGPT|Codex|Sora|Anthropic|Claude|Opus|Sonnet|Gemini|Antigravity|DeepMind|Grok|xAI|DeepSeek|Qwen|Kimi|GLM|Cursor|Nvidia|GPU|token|agent|model|prompt|quota|vibe)\b|模型|大模型|额度|封号|订阅|智能|算力|提示词')
+
+
+def noise_gate(r):
+    """2026-11-30: 拦和 AI 无关的生活帖, 以及 OpenRouter 小幅改价 (<10%) 和非主流厂上架."""
+    t = f"{r.get('title','')} {r.get('source_text','')}"
+    if r.get('src') == 'doc_radar' and 'OpenRouter' in t:
+        if 'openrouter.ai/~' in r.get('url', '') or not any(x in r.get('url', '') for x in ('/openai/', '/anthropic/', '/google/', '/deepseek/', '/qwen/', '/x-ai/', '/moonshotai/')):
+            return 'OpenRouter 非主流'
+        m = re.search(r'([\d.e-]+)/([\d.e-]+)\s*->\s*([\d.e-]+)/([\d.e-]+)', t)
+        if m:
+            try:
+                a, b, c, d = map(float, m.groups())
+                if max(abs(c - a) / a if a else 0, abs(d - b) / b if b else 0) < 0.10:
+                    return 'OpenRouter 小幅改价'
+            except ValueError:
+                pass
+    if r.get('kind') == 'news' and r.get('src') not in ('doc_radar', 'github') and not AI_TOPIC.search(t):
+        return '与 AI 无关'
+    return ''
+
+
 def enrich_x(row, use_llm):
     """X 帖: 拉一手 Bio + 全文 (+ 配图转录); 走 review.http_get 的 30 分钟缓存, 审稿时直接命中."""
     import review, vision_facts
@@ -412,7 +467,7 @@ def feed(path=None, budget=FEED_BUDGET_S):
     have = {r['id'] for r in rows0}
     delivered, blocks = delivered_keys(), block_words()
 
-    jobs = {'scan12': _bg(collect_scan12, now), 'doc_radar': _bg(collect_doc), 'meme_radar': _bg(collect_meme)}
+    jobs = {'scan12': _bg(collect_scan12, now), 'doc_radar': _bg(collect_doc), 'meme_radar': _bg(collect_meme), 'github': _bg(collect_github)}
     notes, cands = [], []
     for name, (t, box) in jobs.items():
         t.join(max(1.0, t0 + budget * 0.6 - time.time()))
@@ -436,7 +491,7 @@ def feed(path=None, budget=FEED_BUDGET_S):
         hay = f"{r.get('title','')} {r.get('source_text','')}".lower()
         if any(b in hay for b in blocks):
             continue
-        why = news_rule_gate(r)  # 规则层拦 + 排序层乘
+        why = noise_gate(r) or news_rule_gate(r)  # 规则层拦 + 排序层乘
         if why:
             rule_killed.append((r, why))
             continue
