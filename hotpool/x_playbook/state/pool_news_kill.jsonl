@@ -155,3 +155,7 @@
 {"ts": 1796137376, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/scaledown/toolcall:free", "author": "OpenRouter新模型上架", "title": "scaledown/toolcall:free"}
 {"ts": 1796137955, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/minimax/minimax-m3.1-flash", "author": "OpenRouter价格变动", "title": "minimax/minimax-m3.1-flash: 0.00000015/0.0000006 -> 0.000000075/0.0000003"}
 {"ts": 1796141078, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-v4-flash-latest: 0.00000004532/0.00000013596 -> 0.0000000456/0.00000027"}
+{"ts": 1796141495, "reason": "与 AI 无关", "url": "https://x.com/vista8/status/2127754074473074822", "author": "@vista8", "title": "全村唯一的希望"}
+{"ts": 1796141495, "reason": "与 AI 无关", "url": "https://x.com/oran_ge/status/2127752200642560069", "author": "@oran_ge", "title": "水墨版本的明朝那些事儿 这效果太牛逼了  本视频使用 Cola+ListenHub 全自动制作 参考了藏师傅的 skill"}
+{"ts": 1796141495, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.000000132/0.000000528 -> 0.0000000825/0.00000033"}
+{"ts": 1796141495, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy4-preview", "author": "OpenRouter价格变动", "title": "tencent/hy4-preview: 0.000000834/0.000002501 -> 0.0000007506/0.0000022509"}
