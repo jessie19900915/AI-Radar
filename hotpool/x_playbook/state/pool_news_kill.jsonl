@@ -93,3 +93,5 @@
 {"ts": 1796084043, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl", "author": "OpenRouter价格变动", "title": "nvidia/nemotron-3.5-super-vl: 0.00000015/0.00000045 -> 0.00000015/0.00000047"}
 {"ts": 1796084043, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.0000000825/0.00000033 -> 0.000000132/0.000000528"}
 {"ts": 1796084043, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy4-preview", "author": "OpenRouter价格变动", "title": "tencent/hy4-preview: 0.0000007506/0.0000022509 -> 0.000000834/0.000002501"}
+{"ts": 1796086953, "reason": "与 AI 无关", "url": "https://x.com/scaling01/status/2127538548119339339", "author": "@scaling01", "title": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems though"}
+{"ts": 1796086953, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000083/0.000000123 -> 0.00000008/0.000000118"}
