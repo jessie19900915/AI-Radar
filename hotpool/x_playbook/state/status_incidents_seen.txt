@@ -3,3 +3,4 @@ https://status.openai.com//incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ
 https://status.claude.com/incidents/3vbyqgnswwxq
 https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA
 https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z
+https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q
