@@ -82,3 +82,5 @@
 {"ts": 1796080414, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000063389/0.000001578 -> 0.00000060178/0.0000015086"}
 {"ts": 1796080414, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b", "author": "OpenRouter价格变动", "title": "reflection/beam-1.0-501b-a23b: 0.0000003/0.000001 -> 0.00000025/0.000001"}
 {"ts": 1796080414, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.2", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.2: 0.000000007/0.0000063 -> 0.000000007/0.0000058"}
+{"ts": 1796083291, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000060178/0.0000015086 -> 0.000000611876/0.0000015369"}
+{"ts": 1796083291, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-v4-flash-latest: 0.00000004532/0.00000013596 -> 0.0000000456/0.00000027"}
