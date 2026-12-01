@@ -14,5 +14,9 @@
   "ai_only_accounts": [
     "Polymarket"
   ],
-  "ai_keywords_regex": "(?i)\\b(AI|A\\.I\\.|AGI|OpenAI|ChatGPT|GPT-?\\d|Anthropic|Claude|Gemini|DeepMind|Google AI|xAI|Grok|Nvidia|NVDA|Jensen|Altman|Dario|Musk|Meta AI|Llama|DeepSeek|Qwen|Kimi|Mistral|Perplexity|LLM|chip|chips|GPU|H100|B200|B300|Blackwell|data ?center|superintelligence|model)\\b"
+  "ai_keywords_regex": "(?i)\\b(AI|A\\.I\\.|AGI|OpenAI|ChatGPT|GPT-?\\d|Anthropic|Claude|Gemini|DeepMind|Google AI|xAI|Grok|Nvidia|NVDA|Jensen|Altman|Dario|Musk|Meta AI|Llama|DeepSeek|Qwen|Kimi|Mistral|Perplexity|LLM|chip|chips|GPU|H100|B200|B300|Blackwell|data ?center|superintelligence|model)\\b",
+  "ai_strict_accounts": [
+    "elonmusk"
+  ],
+  "ai_strict_regex": "(?i)\\b(AI|A\\.I\\.|AGI|OpenAI|ChatGPT|GPT-?\\d*|Anthropic|Claude|Gemini|DeepMind|xAI|Grok|Nvidia|Jensen|Altman|Dario|Hassabis|LLM|LLMs|GPU|GPUs|Colossus|superintelligence|Optimus|data ?centers?|neural|robots?|robotics|Macrohard)\\b"
 }

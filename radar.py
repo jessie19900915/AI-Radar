@@ -164,6 +164,9 @@ def main():
     ai_only = {k.lower() for k in cfg.get("ai_only_accounts", [])}
     ai_re = re.compile(cfg.get("ai_keywords_regex", r"(?i)\bAI\b"))
     cands = [c for c in cands if c["account"].lower() not in ai_only or ai_re.search(c["text"])]
+    strict = {k.lower() for k in cfg.get("ai_strict_accounts", [])}
+    strict_re = re.compile(cfg.get("ai_strict_regex", r"(?i)\bAI\b"))
+    cands = [c for c in cands if c["account"].lower() not in strict or strict_re.search(c["text"])]
     cands.sort(key=lambda c: c["views_per_hour"], reverse=True)
     caps = {k.lower(): v for k, v in cfg.get("per_account_cap", {}).items()}
     kept, count = [], {}
