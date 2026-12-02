@@ -325,3 +325,7 @@
 {"ts": 1796228139, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000083/0.000000122 -> 0.000000085/0.000000125"}
 {"ts": 1796228139, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.000000132/0.000000528 -> 0.0000000825/0.00000033"}
 {"ts": 1796228139, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy4-preview", "author": "OpenRouter价格变动", "title": "tencent/hy4-preview: 0.000000834/0.000002501 -> 0.0000007506/0.0000022509"}
+{"ts": 1796230969, "reason": "与 AI 无关", "url": "https://x.com/OpenAIDevs/status/2128170496172900581", "author": "@OpenAIDevs", "title": "https://x.com/i/article/2128139610777645056"}
+{"ts": 1796230969, "reason": "与 AI 无关", "url": "https://x.com/testingcatalog/status/2128108981973324014", "author": "@testingcatalog", "title": "BREAKING 🔥: Pavel Durov has announced a News Feed on Telegram!   Telegram has always been a unique place for news content if you follow the right channels, sinc"}
+{"ts": 1796230969, "reason": "与 AI 无关", "url": "https://x.com/gdb/status/2128146567425331643", "author": "@gdb", "title": "dots are a product that combines delight and utility, excited that so many more people can now have a dot helping them"}
+{"ts": 1796230969, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~z-ai/glm-latest", "author": "OpenRouter价格变动", "title": "~z-ai/glm-latest: 0.0000004/0.000002464 -> 0.0000012/0.000004"}
