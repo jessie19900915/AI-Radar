@@ -5,3 +5,4 @@ https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA
 https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z
 https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q
 https://status.openai.com//incidents/01M8T24AK7PJH9Z9TBXH58SY6X
+https://status.claude.com/incidents/fm226sc92blq
