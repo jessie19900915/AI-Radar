@@ -509,3 +509,7 @@
 {"ts": 1796303082, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000107/0.000000804 -> 0.000000116/0.000000867"}
 {"ts": 1796303082, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.0000002863/0.0000044 -> 0.00000025608/0.00000076824"}
 {"ts": 1796303082, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-v4-flash-latest: 0.0000000456/0.00000027 -> 0.000000045/0.00000027"}
+{"ts": 1796303633, "reason": "与 AI 无关", "url": "https://x.com/gdb/status/2128421415821173115", "author": "@gdb", "title": "so many subagents on my laptop, such limited ram"}
+{"ts": 1796303633, "reason": "与 AI 无关", "url": "https://x.com/EianLu/status/2128447410905178221", "author": "@EianLu", "title": "https://x.com/i/article/2128437789490573312"}
+{"ts": 1796303633, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.00000025608/0.00000076824 -> 0.0000002304/0.0000044"}
+{"ts": 1796303633, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-v4-flash-latest: 0.000000045/0.00000027 -> 0.00000004488/0.00000013464"}
