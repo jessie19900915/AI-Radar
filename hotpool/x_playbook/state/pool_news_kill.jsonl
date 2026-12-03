@@ -589,3 +589,4 @@
 {"ts": 1796321659, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000083/0.000000122"}
 {"ts": 1796321659, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.000000133/0.0000044 -> 0.0000001188/0.0000044"}
 {"ts": 1796321659, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~z-ai/glm-latest", "author": "OpenRouter价格变动", "title": "~z-ai/glm-latest: 0.0000007/0.0000022 -> 0.0000012/0.000004"}
+{"ts": 1796325086, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000083/0.000000122 -> 0.000000085/0.000000125"}
