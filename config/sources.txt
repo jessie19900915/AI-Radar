@@ -60,7 +60,6 @@ AiBreakfast
 MatthewBerman
 mreflow
 mckaywrigley
-levelsio
 deedydas
 bindureddy
 Yuchenj_UW
