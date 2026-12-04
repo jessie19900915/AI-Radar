@@ -899,3 +899,5 @@
 {"ts": 1796389449, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tngtech/deepseek-r1t2-chimera", "author": "OpenRouter新模型上架", "title": "tngtech/deepseek-r1t2-chimera"}
 {"ts": 1796389449, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro-0813: 0.000000287/0.0000044 -> 0.0000002787/0.0000044"}
 {"ts": 1796389449, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.000000287/0.0000044 -> 0.00000027852/0.00000083556"}
+{"ts": 1796389919, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.00000027852/0.00000083556 -> 0.0000002506/0.0000044"}
+{"ts": 1796389919, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b", "author": "OpenRouter价格变动", "title": "reflection/beam-1.0-501b-a23b: 0.00000025/0.000001 -> 0.0000003/0.000001"}
