@@ -1040,3 +1040,4 @@
 {"ts": 1796450369, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.0000004632/0.0000015215 -> 0.00000044292/0.0000015356"}
 {"ts": 1796450369, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000083/0.000000122 -> 0.000000079/0.000000116"}
 {"ts": 1796450369, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000011/0.000000824 -> 0.000000109/0.000000815"}
+{"ts": 1796451182, "reason": "与 AI 无关", "url": "https://x.com/simonw/status/2129039046647415044", "author": "@simonw", "title": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodid"}
