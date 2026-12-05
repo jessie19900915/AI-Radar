@@ -985,3 +985,5 @@
 {"ts": 1796429588, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.0000000825/0.00000033 -> 0.000000132/0.000000528"}
 {"ts": 1796429588, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy4", "author": "OpenRouter价格变动", "title": "tencent/hy4: 0.000000417/0.0000012505 -> 0.000000834/0.000002501"}
 {"ts": 1796429588, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy4-preview", "author": "OpenRouter价格变动", "title": "tencent/hy4-preview: 0.0000007506/0.0000022509 -> 0.000000834/0.000002501"}
+{"ts": 1796431270, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.0000006153/0.0000015075 -> 0.00000059502/0.0000015216"}
+{"ts": 1796431270, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/gryphe/mythomax-l2-13b", "author": "OpenRouter价格变动", "title": "gryphe/mythomax-l2-13b: 0.0000003/0.0000005 -> 0.00000008/0.00000011"}
