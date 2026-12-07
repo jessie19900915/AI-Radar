@@ -1598,3 +1598,7 @@
 {"ts": 1796656711, "reason": "与 AI 无关", "url": "https://x.com/fankaishuoai/status/2129890218199351537", "author": "@fankaishuoai", "title": "每次当我看到很不礼貌的评论，我总是犹豫拉黑还是礼貌的回复呢？  结果无一例外，每次选择回复结果都会让我后悔，因为我礼貌的回复，得到的都是脏话。  这让我现在明白一个道理：当我看到一个评论，让我感受到不舒服了，别犹豫，直接拉黑。"}
 {"ts": 1796656711, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000083838/0.0000015428 -> 0.00000082824/0.0000015428"}
 {"ts": 1796656711, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.000000111/0.000000835"}
+{"ts": 1796659608, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000082824/0.0000015428 -> 0.00000080796/0.000001564"}
+{"ts": 1796659608, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000111/0.000000835 -> 0.000000117/0.000000878"}
+{"ts": 1796659608, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.0000001948/0.0000044 -> 0.00000019404/0.00000058212"}
+{"ts": 1796659608, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.000000132/0.000000528 -> 0.0000000825/0.00000033"}
