@@ -1590,3 +1590,7 @@
 {"ts": 1796652759, "reason": "与 AI 无关", "url": "https://x.com/oran_ge/status/2129923452236964163", "author": "@oran_ge", "title": "20年前，互联网是逃离现实世界的避风港。 如今，现实世界成了逃离互联网的避风港。"}
 {"ts": 1796652759, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.0000008688/0.0000015217 -> 0.00000085866/0.0000015217"}
 {"ts": 1796652759, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
+{"ts": 1796655998, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000085866/0.0000015217 -> 0.00000083838/0.0000015428"}
+{"ts": 1796655998, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
+{"ts": 1796655998, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.0000002173/0.0000044 -> 0.0000001948/0.0000044"}
+{"ts": 1796655998, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/minimax/minimax-m3.1-flash", "author": "OpenRouter价格变动", "title": "minimax/minimax-m3.1-flash: 0.00000015/0.0000006 -> 0.000000075/0.0000003"}
