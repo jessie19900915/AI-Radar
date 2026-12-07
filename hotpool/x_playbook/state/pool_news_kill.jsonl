@@ -1645,3 +1645,5 @@
 {"ts": 1796677996, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini", "author": "OpenRouter价格变动", "title": "thinkingmachines/inkling-2-mini: 0.00000006/0.00000024 -> 0.00000002475/0.000000099"}
 {"ts": 1796677996, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.3-flash", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.3-flash: 0.0000000356/0.0000000784 -> 0.0000000399/0.0000000784"}
 {"ts": 1796677996, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~z-ai/glm-flash-latest", "author": "OpenRouter价格变动", "title": "~z-ai/glm-flash-latest: 0.0000000356/0.0000000784 -> 0.0000000399/0.0000000784"}
+{"ts": 1796681469, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000065586/0.0000015639 -> 0.00000062544/0.0000015851"}
+{"ts": 1796681469, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000111/0.000000835 -> 0.000000117/0.000000878"}
