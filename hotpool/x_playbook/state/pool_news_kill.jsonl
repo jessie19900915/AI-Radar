@@ -1637,3 +1637,4 @@
 {"ts": 1796674322, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b", "author": "OpenRouter价格变动", "title": "nvidia/nemotron-3-ultra-550b-a55b: 0.0000005/0.00000215 -> 0.00000025/0.000002"}
 {"ts": 1796674322, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.1", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.1: 0.0000014/0.0000044 -> 0.0000008498/0.0000026708"}
 {"ts": 1796674322, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.3-flash", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.3-flash: 0.0000000375/0.000000125 -> 0.0000000356/0.0000000784"}
+{"ts": 1796674644, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.000000111/0.000000835"}
