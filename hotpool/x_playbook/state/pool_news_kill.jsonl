@@ -1775,3 +1775,10 @@
 {"ts": 1796749327, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000115/0.000000864"}
 {"ts": 1796749816, "reason": "与 AI 无关", "url": "https://x.com/emollick/status/2130338632263401581", "author": "@emollick", "title": "Academic paper here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797879"}
 {"ts": 1796749816, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000115/0.000000864 -> 0.00000012/0.0000009"}
+{"ts": 1796753609, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee", "author": "OpenRouter价格变动", "title": "google/gemma-4-26b-a4b-it:tee: 0.000000045/0.000000165 -> 0.0000000433/0.000000159"}
+{"ts": 1796753609, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-27b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-27b: 0.00000025/0.00000243 -> 0.000000249/0.00000243"}
+{"ts": 1796753609, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000115/0.000000864"}
+{"ts": 1796753609, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini", "author": "OpenRouter价格变动", "title": "thinkingmachines/inkling-2-mini: 0.00000002475/0.000000099 -> 0.00000006/0.00000024"}
+{"ts": 1796753609, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee", "author": "OpenRouter价格变动", "title": "thinkingmachines/inkling-2-mini:tee: 0.000000025/0.0000001 -> 0.0000000241/0.0000000965"}
+{"ts": 1796753609, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.1", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.1: 0.0000008498/0.0000026708 -> 0.0000007644/0.0000024024"}
+{"ts": 1796753609, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.1:tee", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.1:tee: 0.00000085/0.00000275 -> 0.000000765/0.000002475"}
