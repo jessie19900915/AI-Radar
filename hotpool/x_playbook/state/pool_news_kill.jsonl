@@ -1773,3 +1773,5 @@
 {"ts": 1796748493, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/meta/muse-ember-1.1:free", "author": "OpenRouter新模型上架", "title": "meta/muse-ember-1.1:free"}
 {"ts": 1796748493, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000083/0.000000122 -> 0.000000085/0.000000125"}
 {"ts": 1796749327, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000115/0.000000864"}
+{"ts": 1796749816, "reason": "与 AI 无关", "url": "https://x.com/emollick/status/2130338632263401581", "author": "@emollick", "title": "Academic paper here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797879"}
+{"ts": 1796749816, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000115/0.000000864 -> 0.00000012/0.0000009"}
