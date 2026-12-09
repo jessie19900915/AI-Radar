@@ -1,0 +1,46 @@
+name: AI 工具和羊毛早报
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 北京时间 9:30
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "填 1 = 不管今天报没报过，立刻再跑一次"
+        required: false
+        default: ""
+  # GitHub 定时器常常迟到: 每次 AI 热点雷达跑完也顺带检查一次（脚本自己判断: 9:30 以后且今天还没报才真正跑）
+  workflow_run:
+    workflows: ["AI 热点雷达"]
+    types: [completed]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: tools-daily
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 生成早报
+        env:
+          OPENCODE_KEY: ${{ secrets.OPENCODE_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: python tools_daily.py
+      - name: 保存去重记录
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/tools_daily.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "tools-daily: 更新去重记录" && (git push || (git pull --rebase -X theirs && git push)))
