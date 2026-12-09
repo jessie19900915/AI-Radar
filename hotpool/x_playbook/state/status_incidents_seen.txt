@@ -13,3 +13,4 @@ https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES
 https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6
 https://status.claude.com/incidents/ghh37vs48662
 https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F
+https://status.claude.com/incidents/9hy5kp9hjyd2
