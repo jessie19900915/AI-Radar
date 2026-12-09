@@ -1913,3 +1913,6 @@
 {"ts": 1796811141, "reason": "与 AI 无关", "url": "https://x.com/xKaka1456/status/2130523790417510611", "author": "@xKaka1456", "title": "奇怪，Tibo 昨天说大的要来了  我怎么啥也没看到  空气来了吗这是"}
 {"ts": 1796814120, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000083/0.000000122 -> 0.000000081/0.000000119"}
 {"ts": 1796814120, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.0000002864/0.0000044 -> 0.0000002787/0.0000044"}
+{"ts": 1796817775, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000081/0.000000119 -> 0.000000083/0.000000122"}
+{"ts": 1796817775, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.0000002787/0.0000044 -> 0.0000002233/0.0000044"}
+{"ts": 1796817775, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.1", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.1: 0.0000014/0.0000044 -> 0.0000009394/0.0000029524"}
