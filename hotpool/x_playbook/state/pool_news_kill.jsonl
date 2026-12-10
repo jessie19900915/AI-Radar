@@ -2178,3 +2178,9 @@
 {"ts": 1796901185, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000082/0.00000012"}
 {"ts": 1796901185, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
 {"ts": 1796901185, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.0000002411/0.0000044 -> 0.00000024024/0.00000072072"}
+{"ts": 1796904253, "reason": "与 AI 无关", "url": "https://x.com/vista8/status/2130923988629201088", "author": "@vista8", "title": "Nanobanana 3 这审美，是我打开方式不对吗？"}
+{"ts": 1796904253, "reason": "与 AI 无关", "url": "https://x.com/vista8/status/2130924782338371831", "author": "@vista8", "title": "MD，无语了，nanobanana3 效果是这样？！"}
+{"ts": 1796904253, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000082/0.00000012 -> 0.000000085/0.000000125"}
+{"ts": 1796904253, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000116/0.000000869"}
+{"ts": 1796904253, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.00000024024/0.00000072072 -> 0.00000019272/0.00000057816"}
+{"ts": 1796904253, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.1", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.1: 0.0000014/0.0000044 -> 0.0000009394/0.0000029524"}
