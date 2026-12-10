@@ -2005,3 +2005,8 @@
 {"ts": 1796861600, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000875"}
 {"ts": 1796861600, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning", "author": "OpenRouter价格变动", "title": "nvidia/nemotron-3.5-lightning: 0.00000006/0.00000016 -> 0.000000025/0.0000001"}
 {"ts": 1796861600, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.0000000825/0.00000033 -> 0.000000132/0.000000528"}
+{"ts": 1796864447, "reason": "与 AI 无关", "url": "https://x.com/scaling01/status/2130822993274380572", "author": "@scaling01", "title": "btw this is entirely unsurprising"}
+{"ts": 1796864447, "reason": "与 AI 无关", "url": "https://x.com/oran_ge/status/2130819271232266242", "author": "@oran_ge", "title": "今天偶然间悟道了长时间游泳的诀窍 可以一口气不到岸边休息游半小时以上，一小时应该也没问题 说起来这诀窍也很简单，就是在水里只用鼻子呼气 不知道为什么用，用嘴呼吸就会气喘吁吁，游个300米就需要休息喘气 而用鼻子呼气就气息平稳，身体就认为可以不休息 也许这就是鼻子进化了上万年之后和大脑达成的一种协议 不知道有没有人说过这"}
+{"ts": 1796864447, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000060516/0.0000015075 -> 0.00000058488/0.0000015286"}
+{"ts": 1796864447, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000081/0.000000119"}
+{"ts": 1796864447, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000875 -> 0.00000012/0.0000009"}
