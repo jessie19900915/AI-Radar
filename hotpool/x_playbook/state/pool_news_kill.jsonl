@@ -2058,3 +2058,6 @@
 {"ts": 1796875166, "reason": "与 AI 无关", "url": "https://x.com/vista8/status/2130833029644132373", "author": "@vista8", "title": "我去，谷歌竟然升级了！  谷歌搜索可以关联谷歌全家桶，搜里面的一切啊。  以后要跟谷歌绑定更紧密了，谢尔盖布林回归后转变这么大吗？"}
 {"ts": 1796875166, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000052404/0.0000015639 -> 0.00000050376/0.0000015004"}
 {"ts": 1796875166, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000875 -> 0.00000012/0.0000009"}
+{"ts": 1796875856, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000050376/0.0000015004 -> 0.00000049362/0.0000015004"}
+{"ts": 1796875856, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000083/0.000000122"}
+{"ts": 1796875856, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000875"}
