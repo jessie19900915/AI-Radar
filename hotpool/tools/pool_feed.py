@@ -323,7 +323,7 @@ def collect_github():
     return out
 
 
-AI_TOPIC = re.compile(r'(?i)\b(AI|AGI|LLM|GPT|OpenAI|ChatGPT|Codex|Sora|Anthropic|Claude|Opus|Sonnet|Gemini|Antigravity|DeepMind|Grok|xAI|DeepSeek|Qwen|Kimi|GLM|Cursor|Nvidia|GPU|token|agent|model|prompt|quota|vibe)\b|模型|大模型|额度|封号|订阅|智能|算力|提示词')
+AI_TOPIC = re.compile(r'(?i)\b(AI|AGI|LLM|GPT|OpenAI|ChatGPT|Codex|Sora|Anthropic|Claude|Opus|Sonnet|Gemini|Antigravity|DeepMind|Grok|xAI|DeepSeek|Qwen|Kimi|GLM|MiniMax|Zhipu|Arena|Cursor|Nvidia|GPU|token|agent|model|prompt|quota|vibe)\b|模型|大模型|额度|封号|订阅|智能|算力|提示词|智谱|月之暗面|通义')
 
 
 def noise_gate(r):

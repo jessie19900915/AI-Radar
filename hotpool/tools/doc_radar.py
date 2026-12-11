@@ -3,7 +3,8 @@
 1. OpenRouter /api/v1/models 新模型上架或单价变更 diff (免 Key);
 2. OpenAI Codex models.json 与 Claude Code 最新 Release 版本 diff;
 3. OpenAI / Anthropic 官方 Status RSS 近 90 分钟新故障告警 (订阅党刚需避坑帖!);
-4. OpenAI / Cursor 官方论坛日榜维权与锁帖热帖 (2026-11-25 加, 卡卡 7 万浏览帖同源).
+4. OpenAI / Cursor 官方论坛日榜维权与锁帖热帖 (2026-11-25 加, 卡卡 7 万浏览帖同源);
+5. 官方公告/博客新文: DeepSeek、MiniMax、智谱、Anthropic、OpenAI、Google、DeepMind、Qwen (2026-12-11 加).
 """
 import email.utils, json, re, sys, time, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -135,6 +136,7 @@ def scan_signals(state_dir=None, now_ts=None, dry_run=False):
         for vendor, rss_url in (
             ('OpenAI', 'https://status.openai.com/history.rss'),
             ('Anthropic', 'https://status.anthropic.com/history.rss'),
+            ('DeepSeek', 'https://status.deepseek.com/history.rss'),  # 2026-12-11 对标 LeoChenX 补
         ):
             try:
                 xml_txt = FETCH_TEXT_FN(rss_url)
@@ -174,7 +176,80 @@ def scan_signals(state_dir=None, now_ts=None, dry_run=False):
         if add_f and not dry_run:
             atomic_write_text(seen_fp, '\n'.join((list(seen_f) + add_f)[-1000:]) + '\n')
 
+        # 5. 官方公告/博客/更新日志新文章 (2026-12-11 对标 LeoChenX 补: 国产厂官网 + 大厂博客)
+        signals.extend(official_pages(st, now, dry_run))
+
     return signals
+
+
+SCORE_OFFICIAL = 20000
+OFFICIAL_RSS = (
+    ('OpenAI官网新文', 'https://openai.com/news/rss.xml'),
+    ('Google AI博客', 'https://blog.google/innovation-and-ai/technology/ai/rss/'),
+    ('DeepMind博客', 'https://deepmind.google/blog/rss.xml'),
+    ('Qwen官方博客', 'https://qwenlm.github.io/blog/index.xml'),
+)
+# (标签, 页面, 取链接的正则, 链接前缀); 首次见到某个源只记底, 不报, 防刷屏
+OFFICIAL_DIFF = (
+    ('DeepSeek官方公告', 'https://api-docs.deepseek.com/updates', r'href="(/news/news\d+/?)"', 'https://api-docs.deepseek.com'),
+    ('MiniMax官方新闻', 'https://www.minimax.io/news', r'href="(/news/[\w-]+)"', 'https://www.minimax.io'),
+    ('智谱更新日志', 'https://docs.bigmodel.cn/cn/update/new-releases', r'(20\d\d-\d\d-\d\d)', None),
+    ('Anthropic官网新文', 'https://www.anthropic.com/sitemap.xml', r'<loc>(https://www\.anthropic\.com/(?:news|research|engineering)/[^<]+)</loc>', ''),
+)
+
+
+def official_pages(st, now, dry_run=False):
+    out = []
+    sp = st / 'official_pages_seen.json'
+    try:
+        seen = json.loads(sp.read_text(encoding='utf-8')) if sp.exists() else {}
+    except Exception:
+        seen = {}
+    changed = False
+    for tag, url in OFFICIAL_RSS:
+        try:
+            root = ET.fromstring(FETCH_TEXT_FN(url))
+            old = set(seen.get(tag, []))
+            items = root.findall('./channel/item')[:20]
+            cur = []
+            for it in items:
+                link = (it.findtext('link') or '').strip()
+                title = (it.findtext('title') or '').strip()
+                pub = (it.findtext('pubDate') or '').strip()
+                if not link:
+                    continue
+                cur.append(link)
+                if tag not in seen or link in old or not pub:
+                    continue
+                try:
+                    pts = email.utils.mktime_tz(email.utils.parsedate_tz(pub))
+                except Exception:
+                    continue
+                if 0 <= now - pts <= 6 * 3600:
+                    out.append(Signal(f"[{tag}] {title} | {link}", SCORE_OFFICIAL))
+            seen[tag] = list(dict.fromkeys(cur + list(old)))[:200]
+            changed = True
+        except Exception:
+            pass
+    for tag, url, pat, base in OFFICIAL_DIFF:
+        try:
+            found = list(dict.fromkeys(re.findall(pat, FETCH_TEXT_FN(url))))
+            if not found:
+                continue
+            old = set(seen.get(tag, []))
+            if tag in seen:
+                new = [x for x in found if x not in old][:5]
+                for x in new:
+                    link = url if base is None else (base + x if base else x)
+                    label = f'新条目 {x}' if base is None else x.rstrip('/').rsplit('/', 1)[-1]
+                    out.append(Signal(f"[{tag}] {label} | {link}", SCORE_OFFICIAL))
+            seen[tag] = list(dict.fromkeys(found + list(old)))[:3000]
+            changed = True
+        except Exception:
+            pass
+    if changed and not dry_run:
+        atomic_write_text(sp, json.dumps(seen, ensure_ascii=False))
+    return out
 
 
 FORUM_KW = re.compile(r'(usage|limit|quota|allowance|credit|ban|banned|suspend|nerf|dumb|downgrad|legacy|retire|deprecat|remov|refund|bill|charg|price|bug|broken|lock|额度|封号|降智|下架|退款|扣费)', re.I)

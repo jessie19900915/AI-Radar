@@ -17,7 +17,9 @@ CORE_TECH_SIGNAL = re.compile(
 OFFICIAL = {
     "openai", "openaidevs", "sama", "gdb", "thsottiaux", "anthropicai", "claudeai", "darioamodei",
     "bcherny", "alexalbert__", "googledeepmind", "officiallogank", "demishassabis",
-    "deepseek_ai", "_mohansolo", "alibaba_qwen", "kimi_moonshot", "moonshotai", "cursor_ai", "xai"
+    "deepseek_ai", "_mohansolo", "alibaba_qwen", "kimi_moonshot", "moonshotai", "cursor_ai", "xai",
+    # 2026-12-11 对标 LeoChenX 补: 国产厂官号 + Google 官号 + 榜单方
+    "zai_org", "minimax_ai", "geminiapp", "sundarpichai", "arena", "artificialanlys", "mustafasuleyman"
 }
 CN_PEERS = [
     "xKaka1456",
@@ -44,7 +46,9 @@ EN_WATCH = [
     "OpenAI", "OpenAIDevs", "sama", "gdb", "thsottiaux", "AnthropicAI", "claudeai", "bcherny",
     "alexalbert__", "GoogleDeepMind", "OfficialLoganK", "demishassabis", "deepseek_ai",
     "Alibaba_Qwen", "MoonshotAI", "cursor_ai", "xai", "karpathy", "swyx", "emollick", "simonw",
-    "levelsio", "rauchg", "_mohansolo", "RohanPhadte", "testingcatalog", "btibor91", "scaling01", "AndrewCurran"
+    "levelsio", "rauchg", "_mohansolo", "RohanPhadte", "testingcatalog", "btibor91", "scaling01", "AndrewCurran",
+    # 2026-12-11 对标 LeoChenX 补
+    "Kimi_Moonshot", "Zai_org", "MiniMax_AI", "GeminiApp", "sundarpichai", "arena", "ArtificialAnlys", "mustafasuleyman"
 ]
 
 
