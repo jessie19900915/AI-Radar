@@ -2225,3 +2225,4 @@
 {"ts": 1796937191, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000081/0.000000119 -> 0.000000085/0.000000125"}
 {"ts": 1796944394, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct", "author": "OpenRouter价格变动", "title": "qwen/qwen3-next-80b-a3b-instruct: 0.0000001/0.0000011 -> 0.00000009/0.0000011"}
 {"ts": 1796944394, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000116/0.000000867"}
+{"ts": 1796947292, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000116/0.000000867 -> 0.00000012/0.0000009"}
