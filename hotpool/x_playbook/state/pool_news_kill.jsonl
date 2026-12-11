@@ -2226,3 +2226,6 @@
 {"ts": 1796944394, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct", "author": "OpenRouter价格变动", "title": "qwen/qwen3-next-80b-a3b-instruct: 0.0000001/0.0000011 -> 0.00000009/0.0000011"}
 {"ts": 1796944394, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000116/0.000000867"}
 {"ts": 1796947292, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000116/0.000000867 -> 0.00000012/0.0000009"}
+{"ts": 1796947891, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000116/0.000000867"}
+{"ts": 1796947891, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy3", "author": "OpenRouter价格变动", "title": "tencent/hy3: 0.0000000825/0.00000033 -> 0.000000132/0.000000528"}
+{"ts": 1796947891, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/tencent/hy4", "author": "OpenRouter价格变动", "title": "tencent/hy4: 0.000000834/0.000002501 -> 0.000000417/0.0000012505"}
