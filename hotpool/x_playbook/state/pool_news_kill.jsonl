@@ -2276,3 +2276,5 @@
 {"ts": 1796989578, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000113/0.000000848 -> 0.00000012/0.0000009"}
 {"ts": 1796991185, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000113/0.000000848"}
 {"ts": 1796992226, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000113/0.000000848 -> 0.00000012/0.0000009"}
+{"ts": 1796994293, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b", "author": "OpenRouter新模型上架", "title": "prism-ml/ternary-bonsai-2-9b"}
+{"ts": 1796994293, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000113/0.00000085"}
