@@ -2429,3 +2429,4 @@
 {"ts": 1797095496, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
 {"ts": 1797096632, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
 {"ts": 1797096632, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/amazon/ergo-1.0:tee", "author": "OpenRouter价格变动", "title": "amazon/ergo-1.0:tee: 0.000000765/0.000002385 -> 0.0000006375/0.0000019875"}
+{"ts": 1797099316, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
