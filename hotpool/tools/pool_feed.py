@@ -325,6 +325,52 @@ def collect_github():
 
 AI_TOPIC = re.compile(r'(?i)\b(AI|AGI|LLM|GPT|OpenAI|ChatGPT|Codex|Sora|Anthropic|Claude|Opus|Sonnet|Gemini|Antigravity|DeepMind|Grok|xAI|DeepSeek|Qwen|Kimi|GLM|MiniMax|Zhipu|Arena|Cursor|Nvidia|GPU|token|agent|model|prompt|quota|vibe)\b|模型|大模型|额度|封号|订阅|智能|算力|提示词|智谱|月之暗面|通义')
 
+# 2026-12-13 Qianwen 加的高质量论坛: Linux DO 日榜 (RSS, 只收 24 小时内、和 AI 有关的)
+FORUM_NOISE = re.compile(r'公益站|中转|渠道|拼车|出售|收购|dddd|破甲|涩')
+FORUM_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
+
+
+def collect_forums():
+    import urllib.request, html as _html
+    from email.utils import parsedate_to_datetime
+    out = []
+    for url, sub in (('https://linux.do/top.rss?period=daily', '[Linux DO 日榜]'),):
+        try:
+            # urllib 会被 Cloudflare 拦 (403), curl 能过
+            for _try in range(3):
+                xml = subprocess.run(['curl', '-s', '-m', '20', '-A', FORUM_UA, url], capture_output=True, timeout=30).stdout.decode('utf-8', 'replace')
+                if '<rss' in xml[:500]:
+                    break
+                time.sleep(5)
+            if '<rss' not in xml[:500]:
+                raise RuntimeError('不是 RSS (可能被 Cloudflare 拦了)')
+        except Exception as e:  # noqa: BLE001
+            out.append({'_err': f'{sub}: {e!r}'[:120]})
+            continue
+        items = re.findall(r'<item>(.*?)</item>', xml, re.S)
+        for rank, it in enumerate(items, 1):
+            def tag(name):
+                m = re.search(rf'<{name}>(.*?)</{name}>', it, re.S)
+                v = m.group(1) if m else ''
+                v = re.sub(r'^<!\[CDATA\[|\]\]>$', '', v.strip())
+                return _html.unescape(v).strip()
+            title, link = tag('title'), tag('link')
+            try:
+                age = time.time() - parsedate_to_datetime(tag('pubDate')).timestamp()
+            except Exception:  # noqa: BLE001
+                continue
+            if not link or age > 24 * 3600:
+                continue
+            body = re.sub(r'<[^>]+>', ' ', tag('description'))
+            body = re.sub(r'\s+', ' ', body)[:600]
+            if not AI_TOPIC.search(title) or FORUM_NOISE.search(title):
+                continue
+            out.append({'kind': 'news', 'sub': sub, 'url': link, 'author': 'linux.do',
+                        'title': f'{title} (日榜第 {rank})', 'source_text': f'{title}\n{body}',
+                        'score': float(max(2000, 9000 - rank * 250)), 'created_at': None, 'src': 'forum'})
+    return out
+
+
 
 def noise_gate(r):
     """2026-11-30: 拦和 AI 无关的生活帖, 以及 OpenRouter 小幅改价 (<10%) 和非主流厂上架."""
@@ -467,7 +513,7 @@ def feed(path=None, budget=FEED_BUDGET_S):
     have = {r['id'] for r in rows0}
     delivered, blocks = delivered_keys(), block_words()
 
-    jobs = {'scan12': _bg(collect_scan12, now), 'doc_radar': _bg(collect_doc), 'meme_radar': _bg(collect_meme), 'github': _bg(collect_github)}
+    jobs = {'scan12': _bg(collect_scan12, now), 'doc_radar': _bg(collect_doc), 'meme_radar': _bg(collect_meme), 'github': _bg(collect_github), 'forums': _bg(collect_forums)}
     notes, cands = [], []
     for name, (t, box) in jobs.items():
         t.join(max(1.0, t0 + budget * 0.6 - time.time()))

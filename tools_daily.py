@@ -179,6 +179,52 @@ def hn_freebies():
     return out
 
 
+# 2026-12-13 Qianwen 加的论坛：Linux DO 福利羊毛区和日榜、NodeSeek（RSS，用 curl 读，urllib 会被 Cloudflare 拦）
+def _rss_items(url):
+    import subprocess
+    from email.utils import parsedate_to_datetime
+    xml = ""
+    for _ in range(2):
+        xml = subprocess.run(["curl", "-s", "-m", "20", "-A", UA, url], capture_output=True, timeout=30).stdout.decode("utf-8", "replace")
+        if "<rss" in xml[:500]:
+            break
+        time.sleep(5)
+    out = []
+    for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
+        def tag(n):
+            m = re.search(rf"<{n}>(.*?)</{n}>", it, re.S)
+            v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", (m.group(1) if m else "").strip())
+            return html.unescape(v).strip()
+        try:
+            t = parsedate_to_datetime(tag("pubDate"))
+        except Exception:  # noqa: BLE001
+            continue
+        out.append({"title": tag("title"), "url": tag("link"), "t": t,
+                    "body": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", tag("description")))[:500]})
+    return out
+
+
+def forum_freebies():
+    out, cut = [], NOW - timedelta(hours=30)
+    for url, src, need_kw in (("https://linux.do/c/welfare/36.rss", "Linux DO 福利羊毛", False),
+                              ("https://linux.do/top.rss?period=daily", "Linux DO 日榜", True),
+                              ("https://rss.nodeseek.com/", "NodeSeek", True)):
+        try:
+            items = _rss_items(url)
+        except Exception as e:  # noqa: BLE001
+            print("[warn]", src, e)
+            continue
+        for it in items:
+            if it["t"] < cut or not it["url"]:
+                continue
+            txt = it["title"] + "\n" + it["body"]
+            if need_kw and not FREEBIE_RE.search(txt):
+                continue
+            out.append({"src": src, "url": it["url"], "text": txt[:700]})
+        time.sleep(2)
+    return out
+
+
 # ---------- 模型 ----------
 def llm(system, user):
     key = os.environ.get("OPENCODE_KEY")
@@ -233,7 +279,7 @@ def main():
 
     # 二、羊毛
     cands, seen_u = [], set()
-    for c in x_freebies() + pool_freebies() + v2ex_freebies() + hn_freebies():
+    for c in x_freebies() + pool_freebies() + v2ex_freebies() + hn_freebies() + forum_freebies():
         if c["url"] and c["url"] not in seen_u and c["url"] not in st["freebies"]:
             seen_u.add(c["url"]); cands.append(c)
     print(f"仓库候选 {len(repos)}，入选 {len(picked)}；羊毛候选 {len(cands)}")
@@ -257,7 +303,7 @@ def main():
             parts.append(f"{i}. **{f['title']}**（{f['src']}）\n   {f['how']}\n   {f['url']}")
     else:
         parts.append("今天没找到新的羊毛。")
-    body = "\n".join(parts) + "\n\n---\n来源：GitHub Trending、官方账号 X 帖、热点池、V2EX、Hacker News。已经报过的不会重复报。"
+    body = "\n".join(parts) + "\n\n---\n来源：GitHub Trending、官方账号 X 帖、热点池、V2EX、Hacker News、Linux DO、NodeSeek。已经报过的不会重复报。"
     title = f"🛠️ AI 工具和羊毛{KIND} {BJ.strftime('%m-%d')}（仓库 {len(picked)} 个，羊毛 {len(free)} 条）"
 
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
