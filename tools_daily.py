@@ -22,6 +22,10 @@ MIN_STARS = 500
 NOW = datetime.now(timezone.utc)
 BJ = NOW + timedelta(hours=8)
 TODAY = BJ.strftime("%Y-%m-%d")
+# 2026-12-13 起一天两档：9:30 早报、21:30 晚报
+IS_PM = BJ.hour * 60 + BJ.minute >= 21 * 60 + 25
+SLOT = TODAY + ("-pm" if IS_PM else "")
+KIND = "晚报" if IS_PM else "早报"
 
 # 发羊毛最多的官方 / 平台账号
 FREEBIE_ACCOUNTS = [
@@ -208,10 +212,10 @@ def main():
     force = os.environ.get("FORCE") == "1"
     st = load_state()
     if not force:
-        if st.get("last_date") == TODAY:
-            print("今天已经报过了"); return
         if BJ.hour * 60 + BJ.minute < 9 * 60 + 25:
             print("还没到北京时间 9:30"); return
+        if st.get("last_date") == SLOT:
+            print("这一档已经报过了"); return
 
     # 一、仓库
     repos = [r for r in trending() if r["repo"] not in st["repos"]]
@@ -254,7 +258,7 @@ def main():
     else:
         parts.append("今天没找到新的羊毛。")
     body = "\n".join(parts) + "\n\n---\n来源：GitHub Trending、官方账号 X 帖、热点池、V2EX、Hacker News。已经报过的不会重复报。"
-    title = f"🛠️ AI 工具和羊毛早报 {BJ.strftime('%m-%d')}（仓库 {len(picked)} 个，羊毛 {len(free)} 条）"
+    title = f"🛠️ AI 工具和羊毛{KIND} {BJ.strftime('%m-%d')}（仓库 {len(picked)} 个，羊毛 {len(free)} 条）"
 
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if token and repo and not os.environ.get("DRY_RUN"):
@@ -271,7 +275,7 @@ def main():
         st["repos"][r["repo"]] = TODAY
     for c in cands:  # 看过的候选都记下，免得明天重复送审
         st["freebies"][c["url"]] = TODAY
-    st["last_date"] = TODAY
+    st["last_date"] = SLOT
     save_state(st)
 
 

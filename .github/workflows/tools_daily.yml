@@ -3,6 +3,7 @@ name: AI 工具和羊毛早报
 on:
   schedule:
     - cron: "30 1 * * *"   # 北京时间 9:30
+    - cron: "30 13 * * *"  # 北京时间 21:30
   workflow_dispatch:
     inputs:
       force:
