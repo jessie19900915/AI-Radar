@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-13",
+ "last_date": "2026-12-13-pm",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -19,7 +19,9 @@
   "DietrichGebert/ponytail": "2026-12-12",
   "usemoss/moss": "2026-12-12",
   "cloudflare/security-audit-skill": "2026-12-13",
-  "mksglu/context-mode": "2026-12-13"
+  "mksglu/context-mode": "2026-12-13",
+  "heygen-com/hyperframes": "2026-12-13",
+  "NousResearch/hermes-agent": "2026-12-13"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -139,6 +141,25 @@
   "https://www.v2ex.com/t/1264102": "2026-12-13",
   "https://hubris.live/": "2026-12-13",
   "https://news.ycombinator.com/item?id=50869932": "2026-12-13",
-  "https://news.ycombinator.com/item?id=50865535": "2026-12-13"
+  "https://news.ycombinator.com/item?id=50865535": "2026-12-13",
+  "https://x.com/thsottiaux/status/2131982894872789205": "2026-12-13",
+  "https://www.v2ex.com/t/1264352": "2026-12-13",
+  "https://www.v2ex.com/t/1264272": "2026-12-13",
+  "https://www.v2ex.com/t/1264251": "2026-12-13",
+  "https://www.v2ex.com/t/1264245": "2026-12-13",
+  "https://www.v2ex.com/t/1264336": "2026-12-13",
+  "https://www.v2ex.com/t/1264238": "2026-12-13",
+  "https://www.v2ex.com/t/1264276": "2026-12-13",
+  "https://www.v2ex.com/t/1264268": "2026-12-13",
+  "https://www.v2ex.com/t/1264327": "2026-12-13",
+  "https://www.v2ex.com/t/1264306": "2026-12-13",
+  "https://www.v2ex.com/t/1264305": "2026-12-13",
+  "https://www.v2ex.com/t/1264302": "2026-12-13",
+  "https://www.v2ex.com/t/1264298": "2026-12-13",
+  "https://www.v2ex.com/t/1264284": "2026-12-13",
+  "https://www.v2ex.com/t/1264275": "2026-12-13",
+  "https://www.v2ex.com/t/1264267": "2026-12-13",
+  "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic": "2026-12-13",
+  "https://www.nodeseek.com/post-1127359-1": "2026-12-13"
  }
 }
