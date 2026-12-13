@@ -2520,3 +2520,5 @@
 {"ts": 1797168574, "reason": "与 AI 无关", "url": "https://x.com/oran_ge/status/2132061703898861705", "author": "@oran_ge", "title": "有没有一种可能，人类已经没有能力去定义新的生产关系了？"}
 {"ts": 1797168574, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000082/0.00000012 -> 0.000000085/0.000000125"}
 {"ts": 1797168574, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~z-ai/glm-flash-latest", "author": "OpenRouter价格变动", "title": "~z-ai/glm-flash-latest: 0.0000000356/0.0000000784 -> 0.0000000356/0.000000093"}
+{"ts": 1797171334, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000082/0.00000012"}
+{"ts": 1797171334, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
