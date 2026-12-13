@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-12",
+ "last_date": "2026-12-13",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -17,7 +17,9 @@
   "BaaRai/ARTEX": "2026-12-12",
   "koala73/worldmonitor": "2026-12-12",
   "DietrichGebert/ponytail": "2026-12-12",
-  "usemoss/moss": "2026-12-12"
+  "usemoss/moss": "2026-12-12",
+  "cloudflare/security-audit-skill": "2026-12-13",
+  "mksglu/context-mode": "2026-12-13"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -117,6 +119,26 @@
   "https://www.v2ex.com/t/1263984": "2026-12-12",
   "https://www.v2ex.com/t/1263974": "2026-12-12",
   "https://www.v2ex.com/t/1263922": "2026-12-12",
-  "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards": "2026-12-12"
+  "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards": "2026-12-12",
+  "https://x.com/dotey/status/2131743773319475518": "2026-12-13",
+  "https://www.v2ex.com/t/1264180": "2026-12-13",
+  "https://www.v2ex.com/t/1264120": "2026-12-13",
+  "https://www.v2ex.com/t/1264178": "2026-12-13",
+  "https://www.v2ex.com/t/1264162": "2026-12-13",
+  "https://www.v2ex.com/t/1264152": "2026-12-13",
+  "https://www.v2ex.com/t/1264129": "2026-12-13",
+  "https://www.v2ex.com/t/1264112": "2026-12-13",
+  "https://www.v2ex.com/t/1264094": "2026-12-13",
+  "https://www.v2ex.com/t/1264193": "2026-12-13",
+  "https://www.v2ex.com/t/1264192": "2026-12-13",
+  "https://www.v2ex.com/t/1264177": "2026-12-13",
+  "https://www.v2ex.com/t/1264164": "2026-12-13",
+  "https://www.v2ex.com/t/1264127": "2026-12-13",
+  "https://www.v2ex.com/t/1264125": "2026-12-13",
+  "https://www.v2ex.com/t/1264121": "2026-12-13",
+  "https://www.v2ex.com/t/1264102": "2026-12-13",
+  "https://hubris.live/": "2026-12-13",
+  "https://news.ycombinator.com/item?id=50869932": "2026-12-13",
+  "https://news.ycombinator.com/item?id=50865535": "2026-12-13"
  }
 }
