@@ -3012,3 +3012,5 @@
 {"ts": 1797250628, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/openai/gpt-5.6-sol", "author": "OpenRouter价格变动", "title": "openai/gpt-5.6-sol: 0.0000055/0.000033 -> 0.000005/0.00003"}
 {"ts": 1797252190, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000082/0.000000121"}
 {"ts": 1797252190, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-flash-latest: 0.000000026/0.00000026 -> 0.00000015/0.0000006"}
+{"ts": 1797252335, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000082/0.000000121 -> 0.000000085/0.000000125"}
+{"ts": 1797252335, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
