@@ -2994,3 +2994,6 @@
 {"ts": 1797248332, "reason": "与 AI 无关", "url": "https://x.com/xiangning0/status/2132407754367332742", "author": "@xiangning0", "title": "Tibo的抽奖已经发放完毕了，没中的可以不用等了😭  话说Tibo在OpenAI的职位真的很高啊  这两天共1100张pro兑换码，价值11万美金说送就送了"}
 {"ts": 1797248332, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000081/0.000000119"}
 {"ts": 1797248332, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
+{"ts": 1797248737, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000083331/0.0000015381 -> 0.00000082317/0.0000015381"}
+{"ts": 1797248737, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000081/0.000000119 -> 0.000000082/0.00000012"}
+{"ts": 1797248737, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
