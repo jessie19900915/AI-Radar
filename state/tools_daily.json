@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-14",
+ "last_date": "2026-12-14-pm",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -21,7 +21,10 @@
   "cloudflare/security-audit-skill": "2026-12-13",
   "mksglu/context-mode": "2026-12-13",
   "heygen-com/hyperframes": "2026-12-13",
-  "NousResearch/hermes-agent": "2026-12-13"
+  "NousResearch/hermes-agent": "2026-12-13",
+  "KeygraphHQ/shannon": "2026-12-14",
+  "AlexsJones/llmfit": "2026-12-14",
+  "Alishahryar1/free-claude-code": "2026-12-14"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -164,6 +167,36 @@
   "https://linux.do/t/topic/3355738": "2026-12-14",
   "https://www.v2ex.com/t/1264401": "2026-12-14",
   "https://www.v2ex.com/t/1264400": "2026-12-14",
-  "https://www.nodeseek.com/post-1127920-1": "2026-12-14"
+  "https://www.nodeseek.com/post-1127920-1": "2026-12-14",
+  "https://x.com/xiangning0/status/2132340226064572647": "2026-12-14",
+  "https://x.com/xiangning0/status/2132348357729259678": "2026-12-14",
+  "https://www.v2ex.com/t/1264508": "2026-12-14",
+  "https://www.v2ex.com/t/1264444": "2026-12-14",
+  "https://www.v2ex.com/t/1264668": "2026-12-14",
+  "https://www.v2ex.com/t/1264665": "2026-12-14",
+  "https://www.v2ex.com/t/1264538": "2026-12-14",
+  "https://www.v2ex.com/t/1264492": "2026-12-14",
+  "https://www.v2ex.com/t/1264415": "2026-12-14",
+  "https://www.v2ex.com/t/1264649": "2026-12-14",
+  "https://www.v2ex.com/t/1264588": "2026-12-14",
+  "https://www.v2ex.com/t/1264568": "2026-12-14",
+  "https://www.v2ex.com/t/1264536": "2026-12-14",
+  "https://www.v2ex.com/t/1264527": "2026-12-14",
+  "https://www.v2ex.com/t/1264491": "2026-12-14",
+  "https://www.v2ex.com/t/1264486": "2026-12-14",
+  "https://www.v2ex.com/t/1264459": "2026-12-14",
+  "https://www.v2ex.com/t/1264456": "2026-12-14",
+  "https://www.v2ex.com/t/1264663": "2026-12-14",
+  "https://www.v2ex.com/t/1264661": "2026-12-14",
+  "https://www.v2ex.com/t/1264591": "2026-12-14",
+  "https://www.v2ex.com/t/1264509": "2026-12-14",
+  "https://www.v2ex.com/t/1264470": "2026-12-14",
+  "https://www.v2ex.com/t/1264453": "2026-12-14",
+  "https://www.v2ex.com/t/1264671": "2026-12-14",
+  "https://www.v2ex.com/t/1264667": "2026-12-14",
+  "https://www.v2ex.com/t/1264645": "2026-12-14",
+  "https://www.v2ex.com/t/1264629": "2026-12-14",
+  "https://www.v2ex.com/t/1264577": "2026-12-14",
+  "https://www.v2ex.com/t/1264572": "2026-12-14"
  }
 }
