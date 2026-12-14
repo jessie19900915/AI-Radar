@@ -3135,3 +3135,5 @@
 {"ts": 1797269968, "reason": "与 AI 无关", "url": "https://x.com/xiangning0/status/2132454231345094700", "author": "@xiangning0", "title": "Deeoseek-v4.1-Flash-1214 速度很快，但速度很慢…  我知道我说的话很奇怪，但这就是我的第一感受😂  目前还没产出效果，深度求索中…"}
 {"ts": 1797269968, "reason": "与 AI 无关", "url": "https://x.com/heydengai/status/2132494127438950909", "author": "@heydengai", "title": "这个猜测其实有迹可循。  孙俊涵在 11 月 16 日发表的 SADL 论文最后，明确将这套方法向多模态扩展列为下一步研究方向。  27 天后，他宣布彻底解决了 JEPA。  至于新方法究竟走到了哪一步，还得等他开源。  论文原文👇  https://arxiv.org/abs/2611.21596"}
 {"ts": 1797269968, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
+{"ts": 1797270399, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.000000762212/0.0000015028 -> 0.000000762212/0.0000015625"}
+{"ts": 1797270399, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000079/0.000000116"}
