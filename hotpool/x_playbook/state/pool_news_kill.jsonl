@@ -2672,3 +2672,5 @@
 {"ts": 1797211903, "reason": "与 AI 无关", "url": "https://x.com/simonw/status/2132277270647824537", "author": "@simonw", "title": "On YouTube: https://www.youtube.com/watch?v=jvSoHC_Phfg"}
 {"ts": 1797211903, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.000000082/0.00000012"}
 {"ts": 1797211903, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
+{"ts": 1797212395, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro", "author": "OpenRouter价格变动", "title": "moonshotai/kimi-k3.1-pro: 0.000000253/0.0000081 -> 0.00000023/0.0000081"}
+{"ts": 1797212395, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest", "author": "OpenRouter价格变动", "title": "~moonshotai/kimi-pro-latest: 0.000000253/0.0000081 -> 0.00000023/0.0000081"}
