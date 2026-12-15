@@ -41,7 +41,26 @@ CN_PEERS = [
     "oran_ge",
     "WaytoAGI",
     "Yuziyyaa",
+    # 2026-12-15 对标 feishu: 额度漏洞/检测预警/实操帖做得好
+    "feishutoday",
 ]
+# 2026-12-15 对标 feishu: 英文爆款 X 长文 (X Article), 给她做「把文章发给你的 AI」引用帖. 不限 AI 话题, 24 小时内.
+ARTICLE_WATCH = [
+    "thedankoe", "alexeixbt", "Thefishermanm", "sahilbloom", "thejustinwelsh", "naval",
+    "karpathy", "emollick", "swyx", "levelsio",
+]
+ARTICLE_MIN_VPH = 800
+
+
+def is_article(s):
+    return bool(s.get("article")) or "x.com/i/article/" in (s.get("text") or "")
+
+
+def article_title(s):
+    a = s.get("article") or {}
+    if isinstance(a, dict):
+        return (a.get("title") or "") + (" | " + a["preview_text"][:100] if a.get("preview_text") else "")
+    return ""
 EN_WATCH = [
     "OpenAI", "OpenAIDevs", "sama", "gdb", "thsottiaux", "AnthropicAI", "claudeai", "bcherny",
     "alexalbert__", "GoogleDeepMind", "OfficialLoganK", "demishassabis", "deepseek_ai",
@@ -57,7 +76,8 @@ def filter_post(s, handle, now_utc, max_hrs=6.0, min_vph=3000):
         return None
     t = dt.datetime.strptime(s["created_at"], "%a %b %d %H:%M:%S %z %Y")
     age_h = (now_utc - t).total_seconds() / 3600.0
-    if age_h > max_hrs or age_h < 0:
+    art = is_article(s) and not s.get("replying_to")
+    if age_h > (24.0 if art else max_hrs) or age_h < 0:
         return None
     q = s.get("quote") or {}
     if q.get("created_at"):
@@ -65,6 +85,8 @@ def filter_post(s, handle, now_utc, max_hrs=6.0, min_vph=3000):
         if (now_utc - qt).total_seconds() / 3600.0 > 24.0:
             return None
     txt = (s.get("text") or "").replace("\n", " ")
+    if art:
+        txt = (article_title(s) + " " + txt).strip()
     qtxt = (q.get("text") or "").replace("\n", " ")
     full_txt = f"{txt} {qtxt}".strip()
     if CSR_NOISE.search(full_txt) and not CORE_TECH_SIGNAL.search(full_txt):
@@ -73,6 +95,10 @@ def filter_post(s, handle, now_utc, max_hrs=6.0, min_vph=3000):
         return None
     views = int(s.get("views") or 0)
     vph = views / max(age_h, 0.25)
+    if art:
+        if vph < ARTICLE_MIN_VPH:
+            return None
+        return (vph, views, age_h, "[英文长文]", handle, str(s.get("id", "")), txt[:180], "")
     is_official = handle.lower() in OFFICIAL and not s.get("replying_to")
     is_cn_peer = handle in CN_PEERS
     eff_min_vph = min(min_vph, 1500) if is_cn_peer else min_vph
@@ -95,7 +121,7 @@ def format_report(hits):
 def main():
     hrs = float(sys.argv[1]) if len(sys.argv) > 1 else 6.0
     now = dt.datetime.now(dt.timezone.utc)
-    all_acc = list(dict.fromkeys(EN_WATCH + CN_PEERS))
+    all_acc = list(dict.fromkeys(EN_WATCH + CN_PEERS + ARTICLE_WATCH))
 
     def _grab(h):
         try:

@@ -386,7 +386,7 @@ def noise_gate(r):
                     return 'OpenRouter 小幅改价'
             except ValueError:
                 pass
-    if r.get('kind') == 'news' and r.get('src') not in ('doc_radar', 'github') and not AI_TOPIC.search(t):
+    if r.get('kind') == 'news' and r.get('src') not in ('doc_radar', 'github') and r.get('sub') != '[英文长文]' and not AI_TOPIC.search(t):
         return '与 AI 无关'
     return ''
 
@@ -562,7 +562,7 @@ def feed(path=None, budget=FEED_BUDGET_S):
     if use_llm and stories:
         tension_job = _bg(llm_tension, stories[:20])
     review_job = None
-    news_rev = [r for r in fresh if r['kind'] == 'news' and not is_doc(r)]
+    news_rev = [r for r in fresh if r['kind'] == 'news' and not is_doc(r) and r.get('sub') != '[英文长文]']
     if use_llm and news_rev:  # 复核层: 与张力复核同受「熟料 >=6 跳过」管
         review_job = _bg(llm_news_review, sorted(news_rev, key=lambda r: (r.get('score_mult', 1), -r['score']))[:NEWS_REVIEW_MAX])  # 无硬词 (×1.0) 的先送, 最可能是水帖
     for t in threads:

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """试跑汇报: 把候选池里还没报过的条目, 追加成当天 issue 的一条评论 (北京时间按天开一个 issue)."""
-import json, os, sys, time, urllib.request
+import json, os, re, sys, time, urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hardrules
 
+# 2026-12-15 对标 feishu: 能写成「现在就能薅 / 现在就要避」的实操条目打标
+PRACTICAL = re.compile(r'(?i)额度|限额|不扣|白嫖|免费|羊毛|漏洞|bug|检测|风控|封号|降智|重置|reset|rate[\s-]*limit|quota|usage\s+limit|free\b|exploit|workaround|loophole|banned|suspended')
 KIND = {'news': '📰 新闻/热帖', 'story': '🧑 真人故事', 'meme': '😂 段子/梗图/视频'}
 
 
@@ -42,7 +44,12 @@ def main():
         out.append(f'\n**{KIND[k]}（{len(sub)}）**')
         for i, r in enumerate(sub, 1):
             t = ' '.join((r.get('title') or '').split())[:140]
-            out.append(f"{i}. {r.get('author','')} {t}\n   {r.get('url','')}")
+            tags = ''
+            if r.get('sub') == '[英文长文]':
+                tags += '📖英文长文 '
+            if PRACTICAL.search(f"{t} {r.get('source_text','')}"):
+                tags += '🛠️实操 '
+            out.append(f"{i}. {tags}{r.get('author','')} {t}\n   {r.get('url','')}")
     body = '\n'.join(out)
     repo, token = os.environ.get('GITHUB_REPOSITORY'), os.environ.get('GITHUB_TOKEN')
     if not repo or not token:
