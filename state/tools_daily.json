@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-15",
+ "last_date": "2026-12-15-pm",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -24,7 +24,12 @@
   "NousResearch/hermes-agent": "2026-12-13",
   "KeygraphHQ/shannon": "2026-12-14",
   "AlexsJones/llmfit": "2026-12-14",
-  "Alishahryar1/free-claude-code": "2026-12-14"
+  "Alishahryar1/free-claude-code": "2026-12-14",
+  "mattpocock/skills": "2026-12-15",
+  "debpalash/VoiceStudio": "2026-12-15",
+  "cursor/plugins": "2026-12-15",
+  "obra/superpowers": "2026-12-15",
+  "openai/skills": "2026-12-15"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -204,6 +209,33 @@
   "https://www.v2ex.com/t/1264673": "2026-12-15",
   "https://www.v2ex.com/t/1264731": "2026-12-15",
   "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/": "2026-12-15",
-  "https://chonk.gg/": "2026-12-15"
+  "https://chonk.gg/": "2026-12-15",
+  "https://linux.do/t/topic/3362167": "2026-12-15",
+  "https://x.com/xiangning0/status/2132707435416818153": "2026-12-15",
+  "https://x.com/xiangning0/status/2132774544121454961": "2026-12-15",
+  "https://www.v2ex.com/t/1264897": "2026-12-15",
+  "https://www.v2ex.com/t/1264974": "2026-12-15",
+  "https://www.v2ex.com/t/1264956": "2026-12-15",
+  "https://www.v2ex.com/t/1264824": "2026-12-15",
+  "https://www.v2ex.com/t/1264776": "2026-12-15",
+  "https://www.v2ex.com/t/1264755": "2026-12-15",
+  "https://www.v2ex.com/t/1264867": "2026-12-15",
+  "https://www.v2ex.com/t/1264864": "2026-12-15",
+  "https://www.v2ex.com/t/1264832": "2026-12-15",
+  "https://www.v2ex.com/t/1264806": "2026-12-15",
+  "https://www.v2ex.com/t/1264781": "2026-12-15",
+  "https://www.v2ex.com/t/1264770": "2026-12-15",
+  "https://www.v2ex.com/t/1264889": "2026-12-15",
+  "https://www.v2ex.com/t/1264858": "2026-12-15",
+  "https://www.v2ex.com/t/1264991": "2026-12-15",
+  "https://www.v2ex.com/t/1264964": "2026-12-15",
+  "https://www.v2ex.com/t/1264961": "2026-12-15",
+  "https://www.v2ex.com/t/1264907": "2026-12-15",
+  "https://www.v2ex.com/t/1264906": "2026-12-15",
+  "https://www.v2ex.com/t/1264901": "2026-12-15",
+  "https://www.v2ex.com/t/1264865": "2026-12-15",
+  "https://www.v2ex.com/t/1264846": "2026-12-15",
+  "https://www.v2ex.com/t/1264839": "2026-12-15",
+  "https://news.ycombinator.com/item?id=50901056": "2026-12-15"
  }
 }
