@@ -3471,3 +3471,6 @@
 {"ts": 1797348048, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.000000111/0.000000835"}
 {"ts": 1797348048, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/minimax/minimax-m3.1-flash", "author": "OpenRouter价格变动", "title": "minimax/minimax-m3.1-flash: 0.00000015/0.0000006 -> 0.000000075/0.0000003"}
 {"ts": 1797350310, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000111/0.000000835 -> 0.000000117/0.000000878"}
+{"ts": 1797350849, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.000000111/0.000000835"}
+{"ts": 1797350849, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.3-flash", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.3-flash: 0.000000042/0.000000184 -> 0.000000074/0.00000024"}
+{"ts": 1797350849, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~z-ai/glm-flash-latest", "author": "OpenRouter价格变动", "title": "~z-ai/glm-flash-latest: 0.000000042/0.000000184 -> 0.000000074/0.00000024"}
