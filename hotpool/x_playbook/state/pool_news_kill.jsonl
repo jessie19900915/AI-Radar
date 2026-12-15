@@ -3317,3 +3317,4 @@
 {"ts": 1797307799, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.00000008/0.000000117 -> 0.000000085/0.000000125"}
 {"ts": 1797307799, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~moonshotai/kimi-latest", "author": "OpenRouter价格变动", "title": "~moonshotai/kimi-latest: 0.0000015/0.0000075 -> 0.000000192/0.0000159"}
 {"ts": 1797308135, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000065755/0.0000015769 -> 0.00000064741/0.0000015769"}
+{"ts": 1797308985, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000064741/0.0000015769 -> 0.000000645632/0.0000015769"}
