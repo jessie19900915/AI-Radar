@@ -3279,3 +3279,5 @@
 {"ts": 1797299137, "reason": "与 AI 无关", "url": "https://x.com/oran_ge/status/2132613737375060204", "author": "@oran_ge", "title": "如果说 astra 还是百花齐放的话 kling 这个全都是同一个模板，同一种画风 在产品正式发布之前，观众已经看吐了"}
 {"ts": 1797299137, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000071839/0.0000015013 -> 0.00000070825/0.0000015013"}
 {"ts": 1797300069, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.00000012/0.0000009 -> 0.000000117/0.000000878"}
+{"ts": 1797300595, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000070825/0.0000015013 -> 0.00000069811/0.0000015013"}
+{"ts": 1797300595, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.5-9b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.5-9b: 0.000000085/0.000000125 -> 0.00000008/0.000000117"}
