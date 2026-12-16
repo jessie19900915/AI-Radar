@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-16",
+ "last_date": "2026-12-16-pm",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -29,7 +29,9 @@
   "debpalash/VoiceStudio": "2026-12-15",
   "cursor/plugins": "2026-12-15",
   "obra/superpowers": "2026-12-15",
-  "openai/skills": "2026-12-15"
+  "openai/skills": "2026-12-15",
+  "openai/plugins": "2026-12-16",
+  "Zaneris/passenger": "2026-12-16"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -247,6 +249,32 @@
   "https://github.com/mrgeorge/authentic": "2026-12-16",
   "https://news.ycombinator.com/item?id=50905886": "2026-12-16",
   "https://easle.net/": "2026-12-16",
-  "https://www.nodeseek.com/post-1133103-1": "2026-12-16"
+  "https://www.nodeseek.com/post-1133103-1": "2026-12-16",
+  "https://x.com/leo114119/status/2133174048674787386": "2026-12-16",
+  "https://www.v2ex.com/t/1265205": "2026-12-16",
+  "https://www.v2ex.com/t/1265198": "2026-12-16",
+  "https://www.v2ex.com/t/1265181": "2026-12-16",
+  "https://www.v2ex.com/t/1265177": "2026-12-16",
+  "https://www.v2ex.com/t/1265166": "2026-12-16",
+  "https://www.v2ex.com/t/1265094": "2026-12-16",
+  "https://www.v2ex.com/t/1265057": "2026-12-16",
+  "https://www.v2ex.com/t/1265053": "2026-12-16",
+  "https://www.v2ex.com/t/1265246": "2026-12-16",
+  "https://www.v2ex.com/t/1265226": "2026-12-16",
+  "https://www.v2ex.com/t/1265209": "2026-12-16",
+  "https://www.v2ex.com/t/1265107": "2026-12-16",
+  "https://www.v2ex.com/t/1265092": "2026-12-16",
+  "https://www.v2ex.com/t/1265214": "2026-12-16",
+  "https://www.v2ex.com/t/1265202": "2026-12-16",
+  "https://www.v2ex.com/t/1265131": "2026-12-16",
+  "https://www.v2ex.com/t/1265261": "2026-12-16",
+  "https://www.v2ex.com/t/1265257": "2026-12-16",
+  "https://www.v2ex.com/t/1265251": "2026-12-16",
+  "https://www.v2ex.com/t/1265245": "2026-12-16",
+  "https://www.v2ex.com/t/1265229": "2026-12-16",
+  "https://www.v2ex.com/t/1265222": "2026-12-16",
+  "https://www.v2ex.com/t/1265201": "2026-12-16",
+  "https://www.v2ex.com/t/1265192": "2026-12-16",
+  "https://terno.app/": "2026-12-16"
  }
 }
