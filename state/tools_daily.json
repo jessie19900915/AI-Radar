@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-16-pm",
+ "last_date": "2026-12-17",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -31,7 +31,8 @@
   "obra/superpowers": "2026-12-15",
   "openai/skills": "2026-12-15",
   "openai/plugins": "2026-12-16",
-  "Zaneris/passenger": "2026-12-16"
+  "Zaneris/passenger": "2026-12-16",
+  "shanraisshan/claude-code-best-practice": "2026-12-17"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -275,6 +276,14 @@
   "https://www.v2ex.com/t/1265222": "2026-12-16",
   "https://www.v2ex.com/t/1265201": "2026-12-16",
   "https://www.v2ex.com/t/1265192": "2026-12-16",
-  "https://terno.app/": "2026-12-16"
+  "https://terno.app/": "2026-12-16",
+  "https://linux.do/t/topic/3372714": "2026-12-17",
+  "https://x.com/testingcatalog/status/2133336174643024162": "2026-12-17",
+  "https://x.com/dotey/status/2133304653571924140": "2026-12-17",
+  "https://www.v2ex.com/t/1265321": "2026-12-17",
+  "https://www.v2ex.com/t/1265298": "2026-12-17",
+  "https://www.v2ex.com/t/1265302": "2026-12-17",
+  "https://www.stift.ink/": "2026-12-17",
+  "https://www.nodeseek.com/post-1135445-1": "2026-12-17"
  }
 }
