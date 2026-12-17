@@ -4212,3 +4212,5 @@
 {"ts": 1797518049, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b", "author": "OpenRouter价格变动", "title": "qwen/qwen3.6-35b-a3b: 0.000000117/0.000000878 -> 0.00000012/0.0000009"}
 {"ts": 1797518049, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/radixark/daisyrose-27b", "author": "OpenRouter价格变动", "title": "radixark/daisyrose-27b: 0.00000015/0.000001875 -> 0.0000002/0.0000025"}
 {"ts": 1797518726, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.000000888188/0.0000015082 -> 0.00000087725/0.0000015082"}
+{"ts": 1797519983, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000087725/0.0000015082 -> 0.00000086711/0.0000015228"}
+{"ts": 1797519983, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/minimax/minimax-m3.1-flash", "author": "OpenRouter价格变动", "title": "minimax/minimax-m3.1-flash: 0.00000015/0.0000006 -> 0.000000075/0.0000003"}
