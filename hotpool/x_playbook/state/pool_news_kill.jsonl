@@ -4392,3 +4392,7 @@
 {"ts": 1797555692, "reason": "与 AI 无关", "url": "https://x.com/vista8/status/2133719122668392751", "author": "@vista8", "title": "忽然觉得 Astra 6.3 像发布了好久。  仔细想，其实就上周😂  指数级增长有多快"}
 {"ts": 1797555692, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000084347/0.0000015381 -> 0.000000888188/0.0000015082"}
 {"ts": 1797555692, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-flash-latest:tee: 0.0000003/0.0000012 -> 0.0000006/0.00000145"}
+{"ts": 1797556379, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-pro-latest: 0.00000066/0.00000198 -> 0.00000132/0.00000396"}
+{"ts": 1797556379, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/minimax/minimax-m3.1-flash", "author": "OpenRouter价格变动", "title": "minimax/minimax-m3.1-flash: 0.000000075/0.0000003 -> 0.00000015/0.0000006"}
+{"ts": 1797556379, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.3-flash", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.3-flash: 0.000000042/0.000000184 -> 0.000000074/0.00000024"}
+{"ts": 1797556379, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~z-ai/glm-flash-latest", "author": "OpenRouter价格变动", "title": "~z-ai/glm-flash-latest: 0.000000042/0.000000184 -> 0.000000074/0.00000024"}
