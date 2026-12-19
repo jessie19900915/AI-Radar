@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-18-pm",
+ "last_date": "2026-12-19",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -36,7 +36,8 @@
   "Leonxlnx/cinetic": "2026-12-17",
   "google-gemini/gemini-skills": "2026-12-18",
   "Leonxlnx/taste-skill": "2026-12-18",
-  "0x4m4/hexstrike-ai": "2026-12-18"
+  "0x4m4/hexstrike-ai": "2026-12-18",
+  "commaai/openpilot": "2026-12-19"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -414,6 +415,27 @@
   "https://linux.do/t/topic/3384397": "2026-12-18",
   "https://linux.do/t/topic/3384313": "2026-12-18",
   "https://linux.do/t/topic/3384094": "2026-12-18",
-  "https://linux.do/t/topic/3384027": "2026-12-18"
+  "https://linux.do/t/topic/3384027": "2026-12-18",
+  "https://x.com/dotey/status/2133971856021434780": "2026-12-19",
+  "https://x.com/dotey/status/2134018767328100826": "2026-12-19",
+  "https://www.v2ex.com/t/1265841": "2026-12-19",
+  "https://www.v2ex.com/t/1265831": "2026-12-19",
+  "https://www.v2ex.com/t/1265834": "2026-12-19",
+  "https://sqlite.org/forum/forumpost/3609795cdc8d": "2026-12-19",
+  "https://sapphire-lang.org/playground/": "2026-12-19",
+  "https://linux.do/t/topic/3388578": "2026-12-19",
+  "https://linux.do/t/topic/3388495": "2026-12-19",
+  "https://linux.do/t/topic/3388288": "2026-12-19",
+  "https://linux.do/t/topic/3388285": "2026-12-19",
+  "https://linux.do/t/topic/3388215": "2026-12-19",
+  "https://linux.do/t/topic/3388128": "2026-12-19",
+  "https://linux.do/t/topic/3388073": "2026-12-19",
+  "https://linux.do/t/topic/3387982": "2026-12-19",
+  "https://linux.do/t/topic/3387979": "2026-12-19",
+  "https://linux.do/t/topic/3387839": "2026-12-19",
+  "https://linux.do/t/topic/3387736": "2026-12-19",
+  "https://linux.do/t/topic/3387293": "2026-12-19",
+  "https://linux.do/t/topic/3387200": "2026-12-19",
+  "https://www.nodeseek.com/post-1140328-1": "2026-12-19"
  }
 }
