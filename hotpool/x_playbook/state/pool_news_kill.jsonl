@@ -6237,3 +6237,4 @@
 {"ts": 1798060553, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition", "author": "OpenRouter价格变动", "title": "cognitivecomputations/dolphin-mistral-24b-venice-edition: 0.0000002/0.0000009 -> 0.0000001/0.00000045"}
 {"ts": 1798062163, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000070487/0.0000015298 -> 0.00000069473/0.000001551"}
 {"ts": 1798062163, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest", "author": "OpenRouter价格变动", "title": "~deepseek/deepseek-flash-latest: 0.00000002/0.0000001 -> 0.00000001/0.00000012"}
+{"ts": 1798064109, "reason": "OpenRouter 小幅改价", "url": "https://openrouter.ai/deepseek/deepseek-v4-pro", "author": "OpenRouter价格变动", "title": "deepseek/deepseek-v4-pro: 0.00000069473/0.000001551 -> 0.00000067445/0.000001551"}
