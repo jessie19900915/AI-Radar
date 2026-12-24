@@ -6625,3 +6625,4 @@
 {"ts": 1798141573, "reason": "与 AI 无关", "url": "https://x.com/heydengai/status/2136113062604144812", "author": "@heydengai", "title": "补充下这个隐藏写法的原理：  用的是 Unicode 变体选择符隐写（Emoji Smuggling）。Unicode 里正好有 256 个变体选择符（U+FE00..U+FE0F + U+E0100..U+E01EF），刚好覆盖 0x00–0xFF 全部字节值，能做到\"1 个不可见字符存 1 个字节\"。  作者把这些"}
 {"ts": 1798141573, "reason": "与 AI 无关", "url": "https://x.com/YxzRainy/status/2136129784006553843", "author": "@YxzRainy", "title": "祝全世界所有人圣诞节快乐🎄🎉  除了 Dario Amodei"}
 {"ts": 1798141573, "reason": "与 AI 无关", "url": "https://x.com/vista8/status/2136153059134984198", "author": "@vista8", "title": "牛逼，伟大！"}
+{"ts": 1798143221, "reason": "OpenRouter 非主流", "url": "https://openrouter.ai/z-ai/glm-5.3", "author": "OpenRouter价格变动", "title": "z-ai/glm-5.3: 0.0000000774/0.000001554 -> 0.00000045/0.000002"}
