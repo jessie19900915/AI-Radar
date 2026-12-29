@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-28-pm",
+ "last_date": "2026-12-29",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -65,7 +65,9 @@
   "alibaba/open-code-review": "2026-12-27",
   "lusor-ai/lusor": "2026-12-28",
   "openai/whisper": "2026-12-28",
-  "NVIDIA/warp": "2026-12-28"
+  "NVIDIA/warp": "2026-12-28",
+  "anhao/ai-pose-gallery-zh": "2026-12-29",
+  "yushui2022/Moltskin-Browser": "2026-12-29"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -1203,6 +1205,40 @@
   "https://linux.do/t/topic/3443501": "2026-12-28",
   "https://linux.do/t/topic/3443441": "2026-12-28",
   "https://linux.do/t/topic/3441164": "2026-12-28",
-  "https://linux.do/t/topic/3187799": "2026-12-28"
+  "https://linux.do/t/topic/3187799": "2026-12-28",
+  "https://x.com/testingcatalog/status/2137547265153569203": "2026-12-29",
+  "https://linux.do/t/topic/3442277": "2026-12-29",
+  "https://linux.do/t/topic/3444566": "2026-12-29",
+  "https://www.v2ex.com/t/1268307": "2026-12-29",
+  "https://www.v2ex.com/t/1268316": "2026-12-29",
+  "https://www.v2ex.com/t/1268347": "2026-12-29",
+  "https://www.v2ex.com/t/1268336": "2026-12-29",
+  "https://www.v2ex.com/t/1268323": "2026-12-29",
+  "https://www.v2ex.com/t/1268313": "2026-12-29",
+  "https://www.v2ex.com/t/1268299": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": "2026-12-29",
+  "https://linux.do/t/topic/3447062": "2026-12-29",
+  "https://linux.do/t/topic/3446992": "2026-12-29",
+  "https://linux.do/t/topic/3446879": "2026-12-29",
+  "https://linux.do/t/topic/3446634": "2026-12-29",
+  "https://linux.do/t/topic/3446492": "2026-12-29",
+  "https://linux.do/t/topic/3446476": "2026-12-29",
+  "https://linux.do/t/topic/3446437": "2026-12-29",
+  "https://linux.do/t/topic/3446338": "2026-12-29",
+  "https://linux.do/t/topic/3446294": "2026-12-29",
+  "https://linux.do/t/topic/3446266": "2026-12-29",
+  "https://linux.do/t/topic/3446212": "2026-12-29",
+  "https://linux.do/t/topic/3446148": "2026-12-29",
+  "https://linux.do/t/topic/3446081": "2026-12-29",
+  "https://linux.do/t/topic/3446077": "2026-12-29",
+  "https://linux.do/t/topic/3445972": "2026-12-29",
+  "https://linux.do/t/topic/3445843": "2026-12-29",
+  "https://linux.do/t/topic/3445834": "2026-12-29",
+  "https://linux.do/t/topic/3445826": "2026-12-29",
+  "https://linux.do/t/topic/3445657": "2026-12-29",
+  "https://linux.do/t/topic/3445419": "2026-12-29",
+  "https://linux.do/t/topic/3445412": "2026-12-29",
+  "https://linux.do/t/topic/3445426": "2026-12-29",
+  "https://www.nodeseek.com/post-1164866-1": "2026-12-29"
  }
 }
