@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-29-pm",
+ "last_date": "2026-12-30",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -68,7 +68,8 @@
   "NVIDIA/warp": "2026-12-28",
   "anhao/ai-pose-gallery-zh": "2026-12-29",
   "yushui2022/Moltskin-Browser": "2026-12-29",
-  "pbakaus/impeccable": "2026-12-29"
+  "pbakaus/impeccable": "2026-12-29",
+  "OpenBMB/VoxCPM": "2026-12-30"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -1287,6 +1288,26 @@
   "https://linux.do/t/topic/3448625": "2026-12-29",
   "https://linux.do/t/topic/3448556": "2026-12-29",
   "https://linux.do/t/topic/3448506": "2026-12-29",
-  "https://linux.do/t/topic/3447369": "2026-12-29"
+  "https://linux.do/t/topic/3447369": "2026-12-29",
+  "https://www.v2ex.com/t/1268603": "2026-12-30",
+  "https://www.v2ex.com/t/1268625": "2026-12-30",
+  "https://www.v2ex.com/t/1268623": "2026-12-30",
+  "https://www.v2ex.com/t/1268624": "2026-12-30",
+  "https://tiltedpint.com/": "2026-12-30",
+  "https://play.gamingcouch.com": "2026-12-30",
+  "https://news.ycombinator.com/item?id=51105481": "2026-12-30",
+  "https://linux.do/t/topic/3452499": "2026-12-30",
+  "https://linux.do/t/topic/3452356": "2026-12-30",
+  "https://linux.do/t/topic/3452349": "2026-12-30",
+  "https://linux.do/t/topic/3452284": "2026-12-30",
+  "https://linux.do/t/topic/3452131": "2026-12-30",
+  "https://linux.do/t/topic/3451928": "2026-12-30",
+  "https://linux.do/t/topic/3451907": "2026-12-30",
+  "https://linux.do/t/topic/3451530": "2026-12-30",
+  "https://linux.do/t/topic/3451400": "2026-12-30",
+  "https://linux.do/t/topic/3451376": "2026-12-30",
+  "https://linux.do/t/topic/3451269": "2026-12-30",
+  "https://linux.do/t/topic/3451246": "2026-12-30",
+  "https://www.nodeseek.com/post-1167415-1": "2026-12-30"
  }
 }
