@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-31",
+ "last_date": "2026-12-31-pm",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -72,7 +72,9 @@
   "OpenBMB/VoxCPM": "2026-12-30",
   "shinyobjectz/raea": "2026-12-30",
   "infiniflow/ragflow": "2026-12-30",
-  "firecrawl/firecrawl": "2026-12-30"
+  "firecrawl/firecrawl": "2026-12-30",
+  "coreyhaines31/marketingskills": "2026-12-31",
+  "Ebony-Vinyl/dsh-our-free-model": "2026-12-31"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -1388,6 +1390,26 @@
   "https://linux.do/t/topic/3457175": "2026-12-31",
   "https://linux.do/t/topic/3456995": "2026-12-31",
   "https://linux.do/t/topic/3455204": "2026-12-31",
-  "https://www.nodeseek.com/post-1169918-1": "2026-12-31"
+  "https://www.nodeseek.com/post-1169918-1": "2026-12-31",
+  "https://linux.do/t/topic/3458269": "2026-12-31",
+  "https://www.v2ex.com/t/1269108": "2026-12-31",
+  "https://www.v2ex.com/t/1269091": "2026-12-31",
+  "https://www.v2ex.com/t/1269082": "2026-12-31",
+  "https://www.v2ex.com/t/1269051": "2026-12-31",
+  "https://www.v2ex.com/t/1269050": "2026-12-31",
+  "https://www.v2ex.com/t/1269014": "2026-12-31",
+  "https://www.v2ex.com/t/1269004": "2026-12-31",
+  "https://www.v2ex.com/t/1269073": "2026-12-31",
+  "https://www.v2ex.com/t/1269028": "2026-12-31",
+  "https://www.v2ex.com/t/1269026": "2026-12-31",
+  "https://www.v2ex.com/t/1268952": "2026-12-31",
+  "https://www.v2ex.com/t/1269124": "2026-12-31",
+  "https://www.v2ex.com/t/1269097": "2026-12-31",
+  "https://www.v2ex.com/t/1269127": "2026-12-31",
+  "https://www.v2ex.com/t/1269087": "2026-12-31",
+  "https://www.v2ex.com/t/1269069": "2026-12-31",
+  "https://www.v2ex.com/t/1269066": "2026-12-31",
+  "https://www.adashape.com": "2026-12-31",
+  "https://www.nodeseek.com/post-1171617-1": "2026-12-31"
  }
 }
