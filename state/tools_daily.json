@@ -1,5 +1,5 @@
 {
- "last_date": "2027-01-02",
+ "last_date": "2027-01-02-pm",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -74,7 +74,10 @@
   "infiniflow/ragflow": "2026-12-30",
   "firecrawl/firecrawl": "2026-12-30",
   "coreyhaines31/marketingskills": "2026-12-31",
-  "Ebony-Vinyl/dsh-our-free-model": "2026-12-31"
+  "Ebony-Vinyl/dsh-our-free-model": "2026-12-31",
+  "NVIDIA/SkillEvaluator": "2027-01-02",
+  "t8y2/motty": "2027-01-02",
+  "huggingface/speech-to-speech": "2027-01-02"
  },
  "freebies": {
   "https://x.com/AISafetyMemes/status/2130214173552541902": "2026-12-09",
@@ -1439,6 +1442,18 @@
   "https://news.ycombinator.com/item?id=51148198": "2027-01-02",
   "https://whimsy.fm/archive": "2027-01-02",
   "https://www.nodeseek.com/post-1174659-1": "2027-01-02",
-  "https://www.nodeseek.com/post-1174647-1": "2027-01-02"
+  "https://www.nodeseek.com/post-1174647-1": "2027-01-02",
+  "https://www.v2ex.com/t/1269448": "2027-01-02",
+  "https://www.v2ex.com/t/1269388": "2027-01-02",
+  "https://www.v2ex.com/t/1269398": "2027-01-02",
+  "https://www.v2ex.com/t/1269402": "2027-01-02",
+  "https://www.v2ex.com/t/1269457": "2027-01-02",
+  "https://www.v2ex.com/t/1269450": "2027-01-02",
+  "https://www.v2ex.com/t/1269436": "2027-01-02",
+  "https://www.v2ex.com/t/1269408": "2027-01-02",
+  "https://www.v2ex.com/t/1269406": "2027-01-02",
+  "https://www.v2ex.com/t/1269396": "2027-01-02",
+  "https://news.ycombinator.com/item?id=51150027": "2027-01-02",
+  "https://www.nodeseek.com/post-1175935-1": "2027-01-02"
  }
 }
