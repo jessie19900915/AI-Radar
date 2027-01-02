@@ -1,5 +1,5 @@
 {
- "last_date": "2027-01-01-pm",
+ "last_date": "2027-01-02",
  "repos": {
   "stablyai/orca": "2026-12-09",
   "magnitudedev/magnitude": "2026-12-09",
@@ -1433,6 +1433,12 @@
   "https://www.v2ex.com/t/1269235": "2027-01-01",
   "https://www.v2ex.com/t/1269219": "2027-01-01",
   "https://www.v2ex.com/t/1269210": "2027-01-01",
-  "https://vnymay.github.io/Manicule/": "2027-01-01"
+  "https://vnymay.github.io/Manicule/": "2027-01-01",
+  "https://www.v2ex.com/t/1269338": "2027-01-02",
+  "https://www.v2ex.com/t/1269355": "2027-01-02",
+  "https://news.ycombinator.com/item?id=51148198": "2027-01-02",
+  "https://whimsy.fm/archive": "2027-01-02",
+  "https://www.nodeseek.com/post-1174659-1": "2027-01-02",
+  "https://www.nodeseek.com/post-1174647-1": "2027-01-02"
  }
 }
